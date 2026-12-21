@@ -51,7 +51,7 @@ let pages = [
   ...new Set(manifest.map((x) => x.category)),
 ];
 let urls = [],
-  origin = "https://nimkit.sagesouffle128.chatgpt.site";
+  origin = "https://nimkit.mallelashashikiran.workers.dev";
 const escape = (s) =>
   s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
 for (let { slug, name, shortDesc } of [

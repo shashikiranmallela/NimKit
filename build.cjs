@@ -47,7 +47,7 @@ const manifest =
   }) +
   ";\n";
 compile("directory.min.js", manifest + sources(["icons", "app"]));
-const origin = process.argv[2] || "https://nimkit.sagesouffle128.chatgpt.site";
+const origin = process.argv[2] || "https://nimkit.mallelashashikiran.workers.dev";
 const main = fs.readFileSync("kit/classic.html", "utf8");
 let links = [];
 const esc = (s) =>

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://nimkit.sagesouffle128.chatgpt.site/sitemap.xml
+Sitemap: https://nimkit.mallelashashikiran.workers.dev/sitemap.xml
