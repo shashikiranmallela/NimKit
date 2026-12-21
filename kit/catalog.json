@@ -1,0 +1,3680 @@
+[
+  {
+    "slug": "bill-generator",
+    "category": "business",
+    "name": "Bill Generator",
+    "shortDesc": "Create clean itemized billing statements with credits, taxes, live A4 preview, and direct PDF export."
+  },
+  {
+    "slug": "break-even-calculator",
+    "category": "business",
+    "name": "Break-Even Calculator",
+    "shortDesc": "Find break-even units, revenue threshold, contribution margin, and target profit volume scenarios."
+  },
+  {
+    "slug": "commission-calculator",
+    "category": "business",
+    "name": "Commission Calculator",
+    "shortDesc": "Compute flat or tiered progressive sales commissions, attainment bonuses, and effective payout rates."
+  },
+  {
+    "slug": "conversion-rate",
+    "category": "business",
+    "name": "Conversion Rate Calculator",
+    "shortDesc": "Calculate visitor-to-customer conversion rates, revenue per visitor, and conversion lift projections."
+  },
+  {
+    "slug": "cpc-calculator",
+    "category": "business",
+    "name": "CPC Calculator",
+    "shortDesc": "Measure cost per click, cost per acquisition, click efficiency, and bid sensitivity across ad budgets."
+  },
+  {
+    "slug": "cpm-calculator",
+    "category": "business",
+    "name": "CPM Calculator",
+    "shortDesc": "Solve for cost per thousand impressions, total campaign spend, or impression volume with scale tables."
+  },
+  {
+    "slug": "credit-note",
+    "category": "business",
+    "name": "Credit Note Generator",
+    "shortDesc": "Issue formal credit memos referencing original invoices with tax adjustments and instant PDF download."
+  },
+  {
+    "slug": "ctr-calculator",
+    "category": "business",
+    "name": "CTR Calculator",
+    "shortDesc": "Compute click-through rates, effective CPC/CPM metrics, and campaign click projections locally."
+  },
+  {
+    "slug": "expense-report",
+    "category": "business",
+    "name": "Expense Report Generator",
+    "shortDesc": "Compile itemized employee expense claims with advance deductions, mileage, and printable PDF reports."
+  },
+  {
+    "slug": "freelance-rate-calculator",
+    "category": "business",
+    "name": "Freelance Rate Calculator",
+    "shortDesc": "Calculate minimum hourly, daily, and retainer rates factoring expenses, taxes, profit buffer, and PTO."
+  },
+  {
+    "slug": "invoice-generator",
+    "category": "business",
+    "name": "Invoice Generator",
+    "shortDesc": "Design printable neo-brutalist A4 invoices with line items, taxes, discounts, and client-side PDF export."
+  },
+  {
+    "slug": "invoice-hours",
+    "category": "business",
+    "name": "Hourly Invoice Generator",
+    "shortDesc": "Turn billable project hours and hourly rates into clean timesheet invoices with instant PDF download."
+  },
+  {
+    "slug": "markup-calculator",
+    "category": "business",
+    "name": "Markup Calculator",
+    "shortDesc": "Convert between cost, markup percentage, selling price, and equivalent gross margin with pricing tiers."
+  },
+  {
+    "slug": "packing-slip",
+    "category": "business",
+    "name": "Packing Slip Generator",
+    "shortDesc": "Produce warehouse packing slips with SKU quantities, carton counts, item weights, and printable PDF."
+  },
+  {
+    "slug": "profit-margin",
+    "category": "business",
+    "name": "Profit Margin Calculator",
+    "shortDesc": "Analyze gross profit, gross margin, net margin after operating expenses, and target-margin pricing tiers."
+  },
+  {
+    "slug": "proforma-invoice",
+    "category": "business",
+    "name": "Proforma Invoice Generator",
+    "shortDesc": "Generate pre-shipment proforma invoices with Incoterms, freight, HS details, and multi-page PDF export."
+  },
+  {
+    "slug": "purchase-order",
+    "category": "business",
+    "name": "Purchase Order Generator",
+    "shortDesc": "Draft formal vendor purchase orders with SKUs, delivery dates, shipping terms, and downloadable PDFs."
+  },
+  {
+    "slug": "quote-generator",
+    "category": "business",
+    "name": "Quote Generator",
+    "shortDesc": "Build itemized project estimates and client quotes with validity dates, live A4 preview, and PDF export."
+  },
+  {
+    "slug": "receipt-generator",
+    "category": "business",
+    "name": "Receipt Generator",
+    "shortDesc": "Issue paid-in-full payment receipts with payment method references, tax totals, and printable PDFs."
+  },
+  {
+    "slug": "revenue-calculator",
+    "category": "business",
+    "name": "Revenue Calculator",
+    "shortDesc": "Calculate gross and net sales revenue, discounts, taxes, MRR/ARR run rate, and volume projections."
+  },
+  {
+    "slug": "roas-calculator",
+    "category": "business",
+    "name": "ROAS Calculator",
+    "shortDesc": "Evaluate Return on Ad Spend, ACoS, net profit after COGS, and break-even ROAS targets."
+  },
+  {
+    "slug": "roi-calculator",
+    "category": "business",
+    "name": "ROI Calculator",
+    "shortDesc": "Compute Return on Investment, annualized ROI, payback multiples, and multi-year compounding scenarios."
+  },
+  {
+    "slug": "salary-calculator",
+    "category": "business",
+    "name": "Salary Calculator",
+    "shortDesc": "Convert hourly, daily, weekly, bi-weekly, monthly, and annual pay with gross and net tax breakdowns."
+  },
+  {
+    "slug": "csv-analyzer",
+    "category": "data",
+    "name": "CSV Analyzer",
+    "shortDesc": "Profile CSV datasets locally with column type inference, null rates, unique counts, and numeric summaries."
+  },
+  {
+    "slug": "csv-chart",
+    "category": "data",
+    "name": "CSV Chart Builder",
+    "shortDesc": "Turn CSV columns into interactive bar, line, pie, and scatter charts with one-click SVG and PNG export."
+  },
+  {
+    "slug": "csv-cleaner",
+    "category": "data",
+    "name": "CSV Cleaner",
+    "shortDesc": "Trim whitespace, strip invisible characters, drop empty rows, and normalize missing values in CSV files."
+  },
+  {
+    "slug": "csv-delimiter-converter",
+    "category": "data",
+    "name": "CSV Delimiter Converter",
+    "shortDesc": "Convert between comma, tab, semicolon, pipe, or custom delimiters using RFC 4180 CSV parsing."
+  },
+  {
+    "slug": "csv-duplicates",
+    "category": "data",
+    "name": "CSV Duplicate Remover",
+    "shortDesc": "Detect, extract, mark, or deduplicate repeated CSV rows across all columns or selected keys."
+  },
+  {
+    "slug": "csv-formatter",
+    "category": "data",
+    "name": "CSV Formatter",
+    "shortDesc": "Reformat CSV files with aligned monospace columns, minimal quoting, or strict RFC 4180 quoting."
+  },
+  {
+    "slug": "csv-merge-columns",
+    "category": "data",
+    "name": "CSV Merge Columns",
+    "shortDesc": "Combine multiple CSV columns into a single field with custom separators and optional cleanup."
+  },
+  {
+    "slug": "csv-missing",
+    "category": "data",
+    "name": "CSV Missing Value Handler",
+    "shortDesc": "Inspect missing cells per column and drop rows or impute with constant, mean, median, mode, or fill."
+  },
+  {
+    "slug": "csv-sort-filter",
+    "category": "data",
+    "name": "CSV Sort & Filter",
+    "shortDesc": "Filter CSV rows by text, numeric, or regex rules and sort columns in ascending or descending order."
+  },
+  {
+    "slug": "csv-split-column",
+    "category": "data",
+    "name": "CSV Split Column",
+    "shortDesc": "Split a CSV column into multiple new columns using a delimiter or regular expression."
+  },
+  {
+    "slug": "csv-studio",
+    "category": "data",
+    "name": "CSV Studio",
+    "shortDesc": "All-in-one 3-column CSV workbench with live table grid, raw editor, JSON export, schema, and profiling."
+  },
+  {
+    "slug": "csv-to-json",
+    "category": "data",
+    "name": "CSV to JSON",
+    "shortDesc": "Convert CSV or TSV data into JSON arrays, keyed maps, 2D matrices, or NDJSON with type inference."
+  },
+  {
+    "slug": "csv-to-tsv",
+    "category": "data",
+    "name": "CSV to TSV",
+    "shortDesc": "Convert comma-separated CSV files into tab-separated TSV format cleanly in your browser."
+  },
+  {
+    "slug": "csv-validator",
+    "category": "data",
+    "name": "CSV Validator",
+    "shortDesc": "Validate CSV syntax, RFC 4180 quoting, consistent column counts, duplicate headers, and empty cells."
+  },
+  {
+    "slug": "json-diff",
+    "category": "data",
+    "name": "JSON Diff",
+    "shortDesc": "Compare two JSON documents structurally by path and line with options to ignore key or array order."
+  },
+  {
+    "slug": "json-formatter",
+    "category": "data",
+    "name": "JSON Formatter",
+    "shortDesc": "Format, minify, sort keys, inspect tree and table views, and convert JSON in a 3-column workbench."
+  },
+  {
+    "slug": "json-schema",
+    "category": "data",
+    "name": "JSON Schema Validator & Generator",
+    "shortDesc": "Validate JSON payloads against Draft-07 or 2020-12 schemas or infer a fresh schema from sample data."
+  },
+  {
+    "slug": "json-studio",
+    "category": "data",
+    "name": "JSON Studio",
+    "shortDesc": "Full 3-column JSON workbench with Raw, Tree, Table, Schema, YAML, and CSV tabs plus live inspector."
+  },
+  {
+    "slug": "json-to-csv",
+    "category": "data",
+    "name": "JSON to CSV",
+    "shortDesc": "Flatten nested JSON arrays and objects into clean RFC 4180 CSV spreadsheets ready for download."
+  },
+  {
+    "slug": "json-validator",
+    "category": "data",
+    "name": "JSON Validator",
+    "shortDesc": "Check JSON syntax with exact line, column, and caret diagnostics plus optional JSONC comment mode."
+  },
+  {
+    "slug": "json-viewer",
+    "category": "data",
+    "name": "JSON Viewer",
+    "shortDesc": "Explore complex JSON payloads with an interactive collapsible tree, search, table view, and path copy."
+  },
+  {
+    "slug": "percentile-calculator",
+    "category": "data",
+    "name": "Percentile Calculator",
+    "shortDesc": "Compute any percentile with linear interpolation, quartiles, IQR, P1-P99 tables, and percentile ranks."
+  },
+  {
+    "slug": "standard-deviation",
+    "category": "data",
+    "name": "Standard Deviation Calculator",
+    "shortDesc": "Calculate sample and population standard deviation, variance, z-scores, and step-by-step deviations."
+  },
+  {
+    "slug": "statistics-calculator",
+    "category": "data",
+    "name": "Statistics Calculator",
+    "shortDesc": "Run descriptive statistics with mean, median, mode, variance, quartiles, outliers, and SVG histogram."
+  },
+  {
+    "slug": "tsv-to-csv",
+    "category": "data",
+    "name": "TSV to CSV",
+    "shortDesc": "Convert tab-separated TSV spreadsheets into RFC 4180 comma-separated CSV output locally."
+  },
+  {
+    "slug": "background-generator",
+    "category": "design",
+    "name": "CSS Background Generator",
+    "shortDesc": "Compose layered CSS backgrounds combining solid base colors, gradients, patterns, and subtle grain with PNG export."
+  },
+  {
+    "slug": "border-radius",
+    "category": "design",
+    "name": "CSS Border Radius Generator",
+    "shortDesc": "Sculpt standard 4-corner or 8-point organic fancy border-radius shapes with live preview and instant CSS output."
+  },
+  {
+    "slug": "clamp-generator",
+    "category": "design",
+    "name": "CSS Clamp Generator",
+    "shortDesc": "Calculate fluid CSS clamp() typography and spacing formulas across custom minimum and maximum viewports."
+  },
+  {
+    "slug": "color-blindness-simulator",
+    "category": "design",
+    "name": "Color Blindness Simulator",
+    "shortDesc": "Preview colors and UI contrast under protanopia, deuteranopia, tritanopia, and achromatopsia using Brettel and Viénot models."
+  },
+  {
+    "slug": "color-tools",
+    "category": "design",
+    "name": "Color Converter & Mixer",
+    "shortDesc": "Convert and blend colors seamlessly across Hex, RGB, HSL, HSV, OKLCH, and CMYK spaces in your browser."
+  },
+  {
+    "slug": "contrast-checker",
+    "category": "design",
+    "name": "WCAG Contrast Checker",
+    "shortDesc": "Measure WCAG 2.1 relative luminance contrast ratios for AA/AAA text and UI targets with one-click OKLCH auto-fix suggestions."
+  },
+  {
+    "slug": "css-blob-generator",
+    "category": "design",
+    "name": "CSS & SVG Blob Generator",
+    "shortDesc": "Generate smooth organic SVG and CSS clip-path blob shapes with adjustable complexity, contrast, seed, and PNG export."
+  },
+  {
+    "slug": "css-button-generator",
+    "category": "design",
+    "name": "CSS Button Generator",
+    "shortDesc": "Design interactive buttons with custom padding, gradients, borders, shadows, and hover states plus clean HTML and CSS."
+  },
+  {
+    "slug": "css-noise-generator",
+    "category": "design",
+    "name": "CSS Noise Overlay Generator",
+    "shortDesc": "Create lightweight SVG feTurbulence data-URI grain overlays with tunable frequency, octaves, and opacity."
+  },
+  {
+    "slug": "css-pattern-generator",
+    "category": "design",
+    "name": "CSS Pattern Generator",
+    "shortDesc": "Build pure CSS geometric backgrounds including dots, grids, diagonal stripes, checkerboards, and isometric tiles."
+  },
+  {
+    "slug": "css-shadow",
+    "category": "design",
+    "name": "CSS Box Shadow Generator",
+    "shortDesc": "Stack multiple inset or outer box-shadow layers with live offset, blur, spread, and opacity controls."
+  },
+  {
+    "slug": "font-inspector",
+    "category": "design",
+    "name": "Local Font Inspector",
+    "shortDesc": "Inspect TTF, OTF, TTC, and WOFF1 font headers, SFNT table directories, metrics, and name records locally with zero uploads."
+  },
+  {
+    "slug": "font-pairing",
+    "category": "design",
+    "name": "Font Pairing Explorer",
+    "shortDesc": "Test curated self-hosted and native system font pairings for headings, body copy, and code without external requests."
+  },
+  {
+    "slug": "glassmorphism-generator",
+    "category": "design",
+    "name": "Glassmorphism CSS Generator",
+    "shortDesc": "Craft frosted-glass cards with live backdrop blur, saturation, translucency, and crisp border highlights."
+  },
+  {
+    "slug": "golden-ratio",
+    "category": "design",
+    "name": "Golden Ratio Calculator",
+    "shortDesc": "Divide layout widths, heights, and type proportions by phi (1.618) with harmonic step sequences."
+  },
+  {
+    "slug": "gradient-generator",
+    "category": "design",
+    "name": "CSS Gradient Generator",
+    "shortDesc": "Build multi-stop linear, radial, and conic CSS gradients with live angle controls and high-resolution PNG export."
+  },
+  {
+    "slug": "grid-calculator",
+    "category": "design",
+    "name": "CSS Grid & Column Calculator",
+    "shortDesc": "Compute column widths, span tables, gutters, and ready-to-paste CSS Grid templates from container specs."
+  },
+  {
+    "slug": "mesh-gradient-generator",
+    "category": "design",
+    "name": "Mesh Gradient Generator",
+    "shortDesc": "Blend multi-point radial mesh gradients with editable color nodes and export to CSS, SVG, or PNG."
+  },
+  {
+    "slug": "neo-brutalism-generator",
+    "category": "design",
+    "name": "Neo-Brutalism CSS Generator",
+    "shortDesc": "Generate bold neo-brutalist card styles with thick ink borders, hard offset shadows, and tactile hover states."
+  },
+  {
+    "slug": "neumorphism-generator",
+    "category": "design",
+    "name": "Neumorphism CSS Generator",
+    "shortDesc": "Create soft-UI flat, concave, convex, and pressed surfaces with calibrated dual light and shadow elevations."
+  },
+  {
+    "slug": "noise-texture-generator",
+    "category": "design",
+    "name": "Noise Texture Generator",
+    "shortDesc": "Synthesize monochrome or colored procedural grain textures on Canvas and export crisp PNG tiles."
+  },
+  {
+    "slug": "palette-generator",
+    "category": "design",
+    "name": "Color Palette Generator",
+    "shortDesc": "Generate harmonious analogous, complementary, triadic, split, monochrome, and shade palettes with CSS and SVG export."
+  },
+  {
+    "slug": "pattern-generator",
+    "category": "design",
+    "name": "SVG Pattern Generator",
+    "shortDesc": "Design seamless tileable SVG patterns with polka, stripe, crosshatch, wave, triangle, and hexagon motifs."
+  },
+  {
+    "slug": "px-to-rem",
+    "category": "design",
+    "name": "PX to REM Converter",
+    "shortDesc": "Convert between px, rem, em, pt, and percent units or batch-rewrite CSS pixel values with a custom root size."
+  },
+  {
+    "slug": "responsive-font-calculator",
+    "category": "design",
+    "name": "Responsive Font Calculator",
+    "shortDesc": "Generate mobile-to-desktop typographic scales with matching line heights and fluid CSS clamp() tokens."
+  },
+  {
+    "slug": "spacing-calculator",
+    "category": "design",
+    "name": "Spacing Scale Calculator",
+    "shortDesc": "Build consistent linear, geometric, Fibonacci, or utility spacing token systems as CSS custom properties."
+  },
+  {
+    "slug": "svg-inspector",
+    "category": "design",
+    "name": "SVG Inspector",
+    "shortDesc": "Sanitize SVG markup via DOMPurify and inspect viewBox, element counts, path commands, IDs, and palette colors."
+  },
+  {
+    "slug": "svg-optimizer",
+    "category": "design",
+    "name": "SVG Optimizer",
+    "shortDesc": "Minify and sanitize SVG files locally by stripping metadata, rounding coordinates, and collapsing empty groups."
+  },
+  {
+    "slug": "svg-to-png",
+    "category": "design",
+    "name": "SVG to PNG Converter",
+    "shortDesc": "Sanitize SVG artwork with DOMPurify and rasterize it onto Canvas at 1x–4x scale for instant PNG download."
+  },
+  {
+    "slug": "svg-tools",
+    "category": "design",
+    "name": "SVG Studio & Converter",
+    "shortDesc": "All-in-one local SVG toolkit to sanitize, optimize, inspect, encode as CSS Data URIs, convert to React JSX, or export PNG."
+  },
+  {
+    "slug": "text-shadow-generator",
+    "category": "design",
+    "name": "CSS Text Shadow Generator",
+    "shortDesc": "Layer crisp, retro, or glowing CSS text-shadow effects with live typography controls and presets."
+  },
+  {
+    "slug": "type-scale",
+    "category": "design",
+    "name": "Modular Type Scale Generator",
+    "shortDesc": "Build harmonious typographic hierarchies from Minor Second to Golden Ratio and export CSS variables."
+  },
+  {
+    "slug": "viewport-calculator",
+    "category": "design",
+    "name": "Viewport Unit Calculator",
+    "shortDesc": "Convert vw, vh, vmin, vmax, and px values across phone, tablet, and desktop viewport presets."
+  },
+  {
+    "slug": "ascii-converter",
+    "category": "developer",
+    "name": "ASCII Converter",
+    "shortDesc": "Convert between plain ASCII text and decimal, hex, octal, or binary character codes locally."
+  },
+  {
+    "slug": "ascii-table",
+    "category": "developer",
+    "name": "ASCII Reference Table",
+    "shortDesc": "Browse and search the complete 0–127 ASCII character table with decimal, hex, octal, and binary values."
+  },
+  {
+    "slug": "base32-encoder",
+    "category": "developer",
+    "name": "Base32 Encoder & Decoder",
+    "shortDesc": "Encode and decode UTF-8 text using RFC 4648 Base32 with optional padding and case controls."
+  },
+  {
+    "slug": "base64",
+    "category": "developer",
+    "name": "Base64 Encoder",
+    "shortDesc": "Encode UTF-8 text or local files to standard or URL-safe Base64 directly in your browser."
+  },
+  {
+    "slug": "base64-decode",
+    "category": "developer",
+    "name": "Base64 Decoder",
+    "shortDesc": "Decode standard or URL-safe Base64 strings back into readable UTF-8 text with zero uploads."
+  },
+  {
+    "slug": "binary-converter",
+    "category": "developer",
+    "name": "Binary Converter",
+    "shortDesc": "Convert UTF-8 text to 8-bit binary bytes and decode binary sequences back to text."
+  },
+  {
+    "slug": "code-point-converter",
+    "category": "developer",
+    "name": "Code Point Converter",
+    "shortDesc": "Translate text to U+XXXX or decimal Unicode code points and decode code-point lists back to text."
+  },
+  {
+    "slug": "hex-decoder",
+    "category": "developer",
+    "name": "Hex Decoder",
+    "shortDesc": "Decode hexadecimal byte sequences (space, colon, or 0x formatted) into UTF-8 text."
+  },
+  {
+    "slug": "hex-encoder",
+    "category": "developer",
+    "name": "Hex Encoder",
+    "shortDesc": "Encode UTF-8 text into hexadecimal bytes with configurable separators, prefixes, and casing."
+  },
+  {
+    "slug": "html-decode",
+    "category": "developer",
+    "name": "HTML Entity Decoder",
+    "shortDesc": "Decode named, decimal, and hexadecimal HTML character entities back into plain text."
+  },
+  {
+    "slug": "html-entities",
+    "category": "developer",
+    "name": "HTML Entity Encoder",
+    "shortDesc": "Escape special HTML characters and non-ASCII symbols into named or numeric HTML entities."
+  },
+  {
+    "slug": "morse-code",
+    "category": "developer",
+    "name": "Morse Code Translator",
+    "shortDesc": "Translate text to ITU Morse code and back with live Web Audio tone playback."
+  },
+  {
+    "slug": "octal-converter",
+    "category": "developer",
+    "name": "Octal Converter",
+    "shortDesc": "Convert UTF-8 text to base-8 octal byte representations and decode octal sequences to text."
+  },
+  {
+    "slug": "rot13",
+    "category": "developer",
+    "name": "ROT13 / ROT47 Cipher",
+    "shortDesc": "Apply classic symmetric ROT13 letter rotation or full printable ASCII ROT47 transformation."
+  },
+  {
+    "slug": "unicode-converter",
+    "category": "developer",
+    "name": "Unicode Escape Converter",
+    "shortDesc": "Convert between UTF-8 text and \\uXXXX, \\u{XXXXX}, or CSS Unicode escape sequences."
+  },
+  {
+    "slug": "unicode-inspector",
+    "category": "developer",
+    "name": "Unicode Inspector",
+    "shortDesc": "Inspect every character's code point, UTF-8 bytes, UTF-16 units, block, and escapes locally."
+  },
+  {
+    "slug": "url-decoder",
+    "category": "developer",
+    "name": "URL Decoder",
+    "shortDesc": "Decode percent-encoded URL components or full URIs back into readable UTF-8 strings."
+  },
+  {
+    "slug": "url-encoder",
+    "category": "developer",
+    "name": "URL Encoder",
+    "shortDesc": "Percent-encode query parameters or full URLs safely using UTF-8 encoding in-browser."
+  },
+  {
+    "slug": "css-formatter",
+    "category": "developer",
+    "name": "CSS Formatter",
+    "shortDesc": "Beautify minified or messy CSS stylesheets with clean indentation and rule spacing."
+  },
+  {
+    "slug": "css-minifier",
+    "category": "developer",
+    "name": "CSS Minifier",
+    "shortDesc": "Compress CSS rules by removing comments and redundant whitespace while preserving calc()."
+  },
+  {
+    "slug": "csv-to-sql",
+    "category": "developer",
+    "name": "CSV to SQL",
+    "shortDesc": "Convert CSV or TSV spreadsheets into SQL INSERT statements and optional CREATE TABLE DDL."
+  },
+  {
+    "slug": "html-formatter",
+    "category": "developer",
+    "name": "HTML Formatter",
+    "shortDesc": "Format HTML5 documents with accurate tag indentation while preserving raw pre and script blocks."
+  },
+  {
+    "slug": "html-minifier",
+    "category": "developer",
+    "name": "HTML Minifier",
+    "shortDesc": "Strip comments and collapse excess whitespace in HTML markup without breaking inline text."
+  },
+  {
+    "slug": "json-escape",
+    "category": "developer",
+    "name": "JSON Escape",
+    "shortDesc": "Escape raw text, quotes, newlines, and control characters into a JSON-safe string."
+  },
+  {
+    "slug": "json-flatten",
+    "category": "developer",
+    "name": "JSON Flatten",
+    "shortDesc": "Flatten nested JSON objects and arrays into single-level delimiter-separated key paths."
+  },
+  {
+    "slug": "json-minifier",
+    "category": "developer",
+    "name": "JSON Minifier",
+    "shortDesc": "Compact JSON payloads by stripping whitespace and validating syntax locally."
+  },
+  {
+    "slug": "json-path",
+    "category": "developer",
+    "name": "JSONPath Tester",
+    "shortDesc": "Query JSON documents using JSONPath selectors, slices, recursive descent, and filters."
+  },
+  {
+    "slug": "json-sort-keys",
+    "category": "developer",
+    "name": "JSON Sort Keys",
+    "shortDesc": "Alphabetically sort JSON object keys recursively in ascending or descending order."
+  },
+  {
+    "slug": "json-to-sql",
+    "category": "developer",
+    "name": "JSON to SQL",
+    "shortDesc": "Generate SQL INSERT statements and table schemas directly from JSON objects or arrays."
+  },
+  {
+    "slug": "json-to-typescript",
+    "category": "developer",
+    "name": "JSON to TypeScript",
+    "shortDesc": "Infer clean TypeScript interfaces and union types from sample JSON payloads."
+  },
+  {
+    "slug": "json-unescape",
+    "category": "developer",
+    "name": "JSON Unescape",
+    "shortDesc": "Decode escaped JSON strings back into readable plain text with original line breaks."
+  },
+  {
+    "slug": "json-unflatten",
+    "category": "developer",
+    "name": "JSON Unflatten",
+    "shortDesc": "Reconstruct nested JSON objects and arrays from flat delimiter-separated keys."
+  },
+  {
+    "slug": "sql-formatter",
+    "category": "developer",
+    "name": "SQL Formatter",
+    "shortDesc": "Pretty-print SQL queries across PostgreSQL, MySQL, SQLite, BigQuery, and T-SQL dialects."
+  },
+  {
+    "slug": "sql-in-clause",
+    "category": "developer",
+    "name": "SQL IN Clause Generator",
+    "shortDesc": "Turn lists of IDs or strings into ready-to-paste SQL IN or NOT IN filter clauses."
+  },
+  {
+    "slug": "sql-insert-generator",
+    "category": "developer",
+    "name": "SQL INSERT Generator",
+    "shortDesc": "Build batched SQL INSERT statements from tabular CSV, TSV, or JSON records."
+  },
+  {
+    "slug": "sql-minifier",
+    "category": "developer",
+    "name": "SQL Minifier",
+    "shortDesc": "Compact SQL queries by stripping comments and extra whitespace while protecting string literals."
+  },
+  {
+    "slug": "xml-formatter",
+    "category": "developer",
+    "name": "XML Formatter",
+    "shortDesc": "Indent XML documents cleanly while preserving attributes, comments, and CDATA sections."
+  },
+  {
+    "slug": "xml-validator",
+    "category": "developer",
+    "name": "XML Validator",
+    "shortDesc": "Verify XML well-formedness with exact line and column diagnostics plus structure stats."
+  },
+  {
+    "slug": "yaml-formatter",
+    "category": "developer",
+    "name": "YAML Formatter",
+    "shortDesc": "Normalize YAML configuration files with consistent indentation, key sorting, and multi-doc support."
+  },
+  {
+    "slug": "yaml-json",
+    "category": "developer",
+    "name": "YAML / JSON Converter",
+    "shortDesc": "Convert seamlessly between YAML and JSON with automatic input format detection."
+  },
+  {
+    "slug": "axios-generator",
+    "category": "developer",
+    "name": "Axios Request Generator",
+    "shortDesc": "Generate clean JavaScript or TypeScript Axios request snippets with headers, params, auth, and body."
+  },
+  {
+    "slug": "cidr-splitter",
+    "category": "developer",
+    "name": "CIDR Subnet Splitter",
+    "shortDesc": "Divide IPv4 or IPv6 CIDR network blocks into smaller equal subnets with host ranges."
+  },
+  {
+    "slug": "curl-converter",
+    "category": "developer",
+    "name": "cURL Converter",
+    "shortDesc": "Parse cURL commands locally and convert them into Fetch, Axios, and HTTPie snippets."
+  },
+  {
+    "slug": "curl-generator",
+    "category": "developer",
+    "name": "cURL Command Generator",
+    "shortDesc": "Build ready-to-run single-line or multiline cURL commands from methods, headers, auth, and payloads."
+  },
+  {
+    "slug": "fetch-generator",
+    "category": "developer",
+    "name": "Fetch API Generator",
+    "shortDesc": "Create standards-compliant JavaScript or TypeScript fetch() snippets with headers and JSON handling."
+  },
+  {
+    "slug": "github-url-parser",
+    "category": "developer",
+    "name": "GitHub URL Parser",
+    "shortDesc": "Extract owner, repo, branch, path, raw file URL, API endpoint, and git clone commands from GitHub links."
+  },
+  {
+    "slug": "http-client",
+    "category": "developer",
+    "name": "HTTP Request Client",
+    "shortDesc": "Compose and send local browser HTTP requests on demand with headers, query params, and cURL export."
+  },
+  {
+    "slug": "http-headers-reference",
+    "category": "developer",
+    "name": "HTTP Headers Reference",
+    "shortDesc": "Search request and response HTTP headers covering CORS, caching, security, auth, and routing."
+  },
+  {
+    "slug": "http-status",
+    "category": "developer",
+    "name": "HTTP Status Codes",
+    "shortDesc": "Browse and filter 1xx–5xx HTTP status codes with RFC notes, cacheability, and retry guidance."
+  },
+  {
+    "slug": "httpie-generator",
+    "category": "developer",
+    "name": "HTTPie Command Generator",
+    "shortDesc": "Generate concise HTTPie CLI commands with typed JSON fields, query params, headers, and auth."
+  },
+  {
+    "slug": "ip-converter",
+    "category": "developer",
+    "name": "IP Address Converter",
+    "shortDesc": "Convert IPv4 and IPv6 addresses across dotted, 32/128-bit integer, hex, binary, octal, and PTR formats."
+  },
+  {
+    "slug": "ip-range-to-cidr",
+    "category": "developer",
+    "name": "IP Range to CIDR",
+    "shortDesc": "Aggregate any start-to-end IPv4 or IPv6 address range into the minimal list of aligned CIDR blocks."
+  },
+  {
+    "slug": "ipv6-calculator",
+    "category": "developer",
+    "name": "IPv6 Subnet Calculator",
+    "shortDesc": "Compress, expand, and subnet 128-bit IPv6 CIDR blocks using exact BigInt arithmetic."
+  },
+  {
+    "slug": "mime-lookup",
+    "category": "developer",
+    "name": "MIME Type Lookup",
+    "shortDesc": "Look up MIME media types, file extensions, compressibility, and text/binary flags offline."
+  },
+  {
+    "slug": "query-string-builder",
+    "category": "developer",
+    "name": "Query String Builder",
+    "shortDesc": "Assemble URL-encoded query strings and complete URLs from key-value pairs with sorting and spacing options."
+  },
+  {
+    "slug": "query-string-parser",
+    "category": "developer",
+    "name": "Query String Parser",
+    "shortDesc": "Decode URL query strings into flat key-value tables, repeated arrays, and nested bracket JSON."
+  },
+  {
+    "slug": "subnet-calculator",
+    "category": "developer",
+    "name": "IPv4 Subnet Calculator",
+    "shortDesc": "Compute IPv4 network, broadcast, wildcard mask, usable host range, class, and binary layout from CIDR or netmask."
+  },
+  {
+    "slug": "url-cleaner",
+    "category": "developer",
+    "name": "URL Tracking Cleaner",
+    "shortDesc": "Strip UTM, fbclid, gclid, and custom tracking parameters from single or multi-line URL lists."
+  },
+  {
+    "slug": "url-parser",
+    "category": "developer",
+    "name": "URL Parser",
+    "shortDesc": "Break any URL into scheme, credentials, host, port, path segments, query parameters, and fragment."
+  },
+  {
+    "slug": "utm-builder",
+    "category": "developer",
+    "name": "UTM Campaign Builder",
+    "shortDesc": "Build campaign-tagged marketing URLs with utm_source, utm_medium, utm_campaign, term, and content."
+  },
+  {
+    "slug": "utm-cleaner",
+    "category": "developer",
+    "name": "UTM Parameter Cleaner",
+    "shortDesc": "Remove utm_* campaign tags cleanly across one or many URLs while keeping functional query parameters."
+  },
+  {
+    "slug": "chmod-calculator",
+    "category": "developer",
+    "name": "Chmod Calculator",
+    "shortDesc": "Convert Unix file permissions between octal (755), symbolic (rwxr-xr-x), and interactive checkboxes."
+  },
+  {
+    "slug": "conventional-commit",
+    "category": "developer",
+    "name": "Conventional Commit Builder",
+    "shortDesc": "Compose and validate Conventional Commits v1.0.0 headers, scopes, breaking changes, and footers."
+  },
+  {
+    "slug": "cron-helper",
+    "category": "developer",
+    "name": "Cron Expression Helper",
+    "shortDesc": "Parse 5-field cron schedules into plain English and preview upcoming execution timestamps."
+  },
+  {
+    "slug": "diff-checker",
+    "category": "developer",
+    "name": "Diff Checker",
+    "shortDesc": "Compare two text or code snippets side-by-side, inline, or as a unified patch locally."
+  },
+  {
+    "slug": "git-branch-name",
+    "category": "developer",
+    "name": "Git Branch Name Generator",
+    "shortDesc": "Turn issue IDs and task titles into clean, Git-valid branch names and checkout commands."
+  },
+  {
+    "slug": "git-commands",
+    "category": "developer",
+    "name": "Git Commands Reference",
+    "shortDesc": "Search common Git workflows and customize commands interactively for branches, stashes, and resets."
+  },
+  {
+    "slug": "gitignore-generator",
+    "category": "developer",
+    "name": ".gitignore Generator",
+    "shortDesc": "Combine curated .gitignore templates for languages, frameworks, IDEs, and operating systems."
+  },
+  {
+    "slug": "hash-generator",
+    "category": "developer",
+    "name": "Hash & HMAC Generator",
+    "shortDesc": "Compute MD5, SHA-1, SHA-256, SHA-384, SHA-512, and HMAC digests for text or local files."
+  },
+  {
+    "slug": "jwt-decoder",
+    "category": "developer",
+    "name": "JWT Decoder",
+    "shortDesc": "Inspect JSON Web Token headers, claims, expiry times, and verify HS256/384/512 signatures offline."
+  },
+  {
+    "slug": "jwt-generator",
+    "category": "developer",
+    "name": "JWT Generator",
+    "shortDesc": "Create and sign HMAC JSON Web Tokens (HS256, HS384, HS512) with custom claims locally."
+  },
+  {
+    "slug": "nanoid-generator",
+    "category": "developer",
+    "name": "NanoID Generator",
+    "shortDesc": "Generate cryptographically strong NanoID strings with custom lengths, alphabets, and entropy stats."
+  },
+  {
+    "slug": "regex-escape",
+    "category": "developer",
+    "name": "Regex Escape & Unescape",
+    "shortDesc": "Safely escape literal strings for regular expressions or unescape regex literals back to text."
+  },
+  {
+    "slug": "regex-library",
+    "category": "developer",
+    "name": "Regex Pattern Library",
+    "shortDesc": "Browse tested, ReDoS-safe regular expressions for emails, URLs, IPv4, UUIDs, SemVer, and more."
+  },
+  {
+    "slug": "regex-match-extractor",
+    "category": "developer",
+    "name": "Regex Match Extractor",
+    "shortDesc": "Extract all regex matches or capture groups into deduplicated lists, JSON arrays, or CSV."
+  },
+  {
+    "slug": "regex-splitter",
+    "category": "developer",
+    "name": "Regex Splitter",
+    "shortDesc": "Split raw text using regular expressions with trimming, empty-item filtering, and JSON/CSV export."
+  },
+  {
+    "slug": "regex-tester",
+    "category": "developer",
+    "name": "Regex Tester",
+    "shortDesc": "Test regular expressions with live match highlighting, capture groups, replacement preview, and ReDoS protection."
+  },
+  {
+    "slug": "semver-calculator",
+    "category": "developer",
+    "name": "SemVer Range Calculator",
+    "shortDesc": "Bump semantic versions and evaluate caret, tilde, hyphen, and OR ranges against version lists."
+  },
+  {
+    "slug": "semver-parser",
+    "category": "developer",
+    "name": "SemVer Parser & Comparator",
+    "shortDesc": "Parse SemVer 2.0.0 strings into major, minor, patch, prerelease, and build components and compare precedence."
+  },
+  {
+    "slug": "timestamp-converter",
+    "category": "developer",
+    "name": "Timestamp Converter",
+    "shortDesc": "Convert between Unix epochs (s/ms/us/ns), ISO 8601, RFC 2822, relative time, and global timezones."
+  },
+  {
+    "slug": "uuid-generator",
+    "category": "developer",
+    "name": "UUID Generator & Inspector",
+    "shortDesc": "Generate batches of RFC 4122 v4 and timestamp-ordered RFC 9562 v7 UUIDs or inspect existing UUIDs."
+  },
+  {
+    "slug": "browser-info",
+    "category": "developer",
+    "name": "Browser Info Inspector",
+    "shortDesc": "Inspect your local browser engine, viewport, screen metrics, hardware concurrency, and Web APIs with zero network requests."
+  },
+  {
+    "slug": "code-to-image",
+    "category": "developer",
+    "name": "Code to Image",
+    "shortDesc": "Render syntax-highlighted code snippets onto a customizable canvas with themes, window frames, and PNG export."
+  },
+  {
+    "slug": "css-playground",
+    "category": "developer",
+    "name": "CSS Playground",
+    "shortDesc": "Experiment with CSS rules and HTML markup live inside a strict sandboxed iframe preview."
+  },
+  {
+    "slug": "html-playground",
+    "category": "developer",
+    "name": "HTML Playground",
+    "shortDesc": "Author and preview HTML, CSS, and JavaScript safely inside a network-isolated sandboxed iframe."
+  },
+  {
+    "slug": "javascript-playground",
+    "category": "developer",
+    "name": "JavaScript Playground",
+    "shortDesc": "Run JavaScript snippets locally in an isolated sandbox with captured console logs and return value inspection."
+  },
+  {
+    "slug": "keyboard-tester",
+    "category": "developer",
+    "name": "Keyboard Tester",
+    "shortDesc": "Verify keycaps and inspect real-time KeyboardEvent key, code, location, and modifier states locally."
+  },
+  {
+    "slug": "mock-csv",
+    "category": "developer",
+    "name": "Mock CSV Generator",
+    "shortDesc": "Generate realistic local CSV datasets with customizable columns, delimiters, seeds, and instant file download."
+  },
+  {
+    "slug": "mock-data-generator",
+    "category": "developer",
+    "name": "Mock Data Generator",
+    "shortDesc": "Build custom schemas with names, emails, UUIDs, prices, and timestamps to export JSON, CSV, or SQL locally."
+  },
+  {
+    "slug": "mock-json",
+    "category": "developer",
+    "name": "Mock JSON Generator",
+    "shortDesc": "Create structured mock JSON arrays or wrapped API payloads locally with optional reproducible seeds."
+  },
+  {
+    "slug": "user-agent",
+    "category": "developer",
+    "name": "User-Agent Parser",
+    "shortDesc": "Parse your current or custom User-Agent strings locally to identify browser, engine, OS, and device details."
+  },
+  {
+    "slug": "batch-images",
+    "category": "files",
+    "name": "Batch Image Converter & Resizer",
+    "shortDesc": "Resize and convert multiple images between PNG, JPEG, and WebP locally and export as a ZIP."
+  },
+  {
+    "slug": "batch-rename",
+    "category": "files",
+    "name": "Batch File Renamer",
+    "shortDesc": "Rename multiple files using find/replace, regex, prefixes, numbering, and case rules with ZIP export."
+  },
+  {
+    "slug": "duplicate-files",
+    "category": "files",
+    "name": "Duplicate File Finder",
+    "shortDesc": "Detect exact duplicate files using streaming SHA-256 content hashes and measure reclaimable space."
+  },
+  {
+    "slug": "file-compare",
+    "category": "files",
+    "name": "File Compare (Binary & Text)",
+    "shortDesc": "Compare two files side by side with windowed byte-level diffs and line-by-line text diffs."
+  },
+  {
+    "slug": "file-inspector",
+    "category": "files",
+    "name": "File Inspector",
+    "shortDesc": "Inspect file magic bytes, Shannon entropy, printable text ratio, size, and SHA-256 checksum locally."
+  },
+  {
+    "slug": "file-size-analyzer",
+    "category": "files",
+    "name": "File Size Analyzer",
+    "shortDesc": "Analyze storage distribution across multiple files by size bucket, file extension, and largest items."
+  },
+  {
+    "slug": "file-type-detector",
+    "category": "files",
+    "name": "File Type & Magic-Byte Detector",
+    "shortDesc": "Identify true file formats via header magic bytes without loading large files completely into memory."
+  },
+  {
+    "slug": "folder-inspector",
+    "category": "files",
+    "name": "Folder Inspector",
+    "shortDesc": "Explore directory trees, folder sizes, and extension breakdowns with CSV and JSON report export."
+  },
+  {
+    "slug": "hex-viewer",
+    "category": "files",
+    "name": "Hex Viewer & Binary Inspector",
+    "shortDesc": "Page through huge binary files via File.slice() windows with ASCII sidebar and endian value decoding."
+  },
+  {
+    "slug": "zip-browser",
+    "category": "files",
+    "name": "ZIP Archive Browser",
+    "shortDesc": "Browse ZIP folder trees, inspect compression ratios, preview entries, and extract individual files."
+  },
+  {
+    "slug": "zip-create",
+    "category": "files",
+    "name": "ZIP Creator",
+    "shortDesc": "Bundle files and custom text entries into a compressed ZIP archive with configurable Deflate level."
+  },
+  {
+    "slug": "zip-tool",
+    "category": "files",
+    "name": "ZIP Archive Toolkit",
+    "shortDesc": "Extract, add, remove, and re-compress ZIP archive entries locally in your browser."
+  },
+  {
+    "slug": "avif-to-jpg",
+    "category": "images",
+    "name": "AVIF to JPG Converter",
+    "shortDesc": "Convert AVIF images to widely compatible JPG files with customizable quality and background fill."
+  },
+  {
+    "slug": "avif-to-png",
+    "category": "images",
+    "name": "AVIF to PNG Converter",
+    "shortDesc": "Convert AVIF images to lossless PNG files while preserving alpha transparency in your browser."
+  },
+  {
+    "slug": "batch-compress",
+    "category": "images",
+    "name": "Batch Image Compressor",
+    "shortDesc": "Compress multiple PNG, JPG, and WebP images locally at once and download them in a single ZIP."
+  },
+  {
+    "slug": "batch-convert",
+    "category": "images",
+    "name": "Batch Image Converter",
+    "shortDesc": "Convert multiple images across PNG, JPG, WebP, and AVIF formats locally and export as a ZIP."
+  },
+  {
+    "slug": "batch-crop",
+    "category": "images",
+    "name": "Batch Image Cropper",
+    "shortDesc": "Crop multiple images to consistent aspect ratios or pixel margins in one pass and export as a ZIP."
+  },
+  {
+    "slug": "batch-resize",
+    "category": "images",
+    "name": "Batch Image Resizer",
+    "shortDesc": "Resize multiple images together by width, height, percentage, or fit box and download as a ZIP."
+  },
+  {
+    "slug": "batch-rotate",
+    "category": "images",
+    "name": "Batch Image Rotator",
+    "shortDesc": "Rotate and flip multiple images at once locally and package every output into a ZIP archive."
+  },
+  {
+    "slug": "bmp-to-png",
+    "category": "images",
+    "name": "BMP to PNG Converter",
+    "shortDesc": "Convert uncompressed BMP bitmap images into compact lossless PNG files directly in your browser."
+  },
+  {
+    "slug": "circle-crop",
+    "category": "images",
+    "name": "Circle Crop Image",
+    "shortDesc": "Crop any photo or graphic into a crisp circular avatar with transparent PNG background."
+  },
+  {
+    "slug": "gif-maker",
+    "category": "images",
+    "name": "Animated GIF Maker",
+    "shortDesc": "Combine multiple image frames into an animated GIF with custom frame delays, loop count, and palette size."
+  },
+  {
+    "slug": "gif-to-png",
+    "category": "images",
+    "name": "GIF to PNG Frame Extractor",
+    "shortDesc": "Decode animated GIF files into individual PNG frames and download single frames or all frames as a ZIP."
+  },
+  {
+    "slug": "image-compress",
+    "category": "images",
+    "name": "Image Compressor",
+    "shortDesc": "Reduce image file sizes locally with quality control and lossless or quantized PNG compression."
+  },
+  {
+    "slug": "image-convert",
+    "category": "images",
+    "name": "Image Converter",
+    "shortDesc": "Convert images between PNG, JPG, WebP, and AVIF formats instantly in your browser with zero uploads."
+  },
+  {
+    "slug": "image-crop",
+    "category": "images",
+    "name": "Image Cropper",
+    "shortDesc": "Crop images to exact pixel coordinates or preset aspect ratios like 1:1, 4:3, and 16:9 locally."
+  },
+  {
+    "slug": "image-dimensions",
+    "category": "images",
+    "name": "Image Dimensions Inspector",
+    "shortDesc": "Inspect image width, height, aspect ratio, megapixels, color depth, and alpha channel metadata locally."
+  },
+  {
+    "slug": "image-flip",
+    "category": "images",
+    "name": "Image Flipper",
+    "shortDesc": "Mirror images horizontally or vertically with instant live preview and lossless local export."
+  },
+  {
+    "slug": "image-optimizer",
+    "category": "images",
+    "name": "Image Optimizer",
+    "shortDesc": "Optimize images for the web using PNG palette quantization, dimension caps, and modern format export."
+  },
+  {
+    "slug": "image-resize",
+    "category": "images",
+    "name": "Image Resizer",
+    "shortDesc": "Resize images by exact pixels, target width or height, percentage scale, or fit bounds locally."
+  },
+  {
+    "slug": "image-rotate",
+    "category": "images",
+    "name": "Image Rotator",
+    "shortDesc": "Rotate images by 90°, 180°, 270°, or any custom angle with clean transparent or solid fill."
+  },
+  {
+    "slug": "image-split",
+    "category": "images",
+    "name": "Image Grid Splitter",
+    "shortDesc": "Slice an image into rows and columns of equal tiles and download individual pieces or a ZIP archive."
+  },
+  {
+    "slug": "image-to-base64",
+    "category": "images",
+    "name": "Image to Base64 Converter",
+    "shortDesc": "Encode any image into raw Base64, Data URL, CSS background-image url(), and HTML img tag snippets."
+  },
+  {
+    "slug": "image-to-ico",
+    "category": "images",
+    "name": "Image to ICO Converter",
+    "shortDesc": "Generate multi-size Windows and favicon .ico bundles containing 16, 32, 48, and 256 px PNG icons."
+  },
+  {
+    "slug": "image-transform",
+    "category": "images",
+    "name": "Image Transform Studio",
+    "shortDesc": "Crop, resize, rotate, flip, and convert an image in one unified non-destructive local studio."
+  },
+  {
+    "slug": "image-viewer",
+    "category": "images",
+    "name": "Image Viewer & Transparency Inspector",
+    "shortDesc": "Inspect images with smooth pan and zoom controls, checkered transparency grid, and pixel details."
+  },
+  {
+    "slug": "jpg-to-png",
+    "category": "images",
+    "name": "JPG to PNG Converter",
+    "shortDesc": "Convert JPEG photos into lossless PNG images locally in your browser with instant download."
+  },
+  {
+    "slug": "jpg-to-webp",
+    "category": "images",
+    "name": "JPG to WebP Converter",
+    "shortDesc": "Convert JPEG images into smaller, high-efficiency WebP files with adjustable compression quality."
+  },
+  {
+    "slug": "png-to-jpg",
+    "category": "images",
+    "name": "PNG to JPG Converter",
+    "shortDesc": "Convert PNG images to JPG with custom quality and selectable background fill for transparent areas."
+  },
+  {
+    "slug": "png-to-webp",
+    "category": "images",
+    "name": "PNG to WebP Converter",
+    "shortDesc": "Convert PNG images to WebP while preserving alpha transparency and reducing file size locally."
+  },
+  {
+    "slug": "rounded-corners",
+    "category": "images",
+    "name": "Rounded Corners Image Maker",
+    "shortDesc": "Add smooth rounded corners to any image with transparent PNG output or custom background fill."
+  },
+  {
+    "slug": "sprite-sheet-generator",
+    "category": "images",
+    "name": "Sprite Sheet Generator",
+    "shortDesc": "Pack multiple images into a single PNG sprite sheet with generated CSS positions and JSON frame map."
+  },
+  {
+    "slug": "webp-to-jpg",
+    "category": "images",
+    "name": "WebP to JPG Converter",
+    "shortDesc": "Convert WebP images into universal JPG files with configurable quality and background color."
+  },
+  {
+    "slug": "webp-to-png",
+    "category": "images",
+    "name": "WebP to PNG Converter",
+    "shortDesc": "Convert WebP images into lossless PNG files while preserving transparency directly in your browser."
+  },
+  {
+    "slug": "blur-image",
+    "category": "images",
+    "name": "Blur Image",
+    "shortDesc": "Apply smooth Gaussian or fast box blur to images locally with live before/after comparison."
+  },
+  {
+    "slug": "color-extractor",
+    "category": "images",
+    "name": "Image Color Extractor",
+    "shortDesc": "Extract dominant colors from any image using K-Means or Median-Cut clustering and export Hex, CSS, or JSON."
+  },
+  {
+    "slug": "colorize-image",
+    "category": "images",
+    "name": "Colorize Image",
+    "shortDesc": "Tint monochrome or full-color photos with a custom HSL hue, saturation, and blend intensity."
+  },
+  {
+    "slug": "duotone-generator",
+    "category": "images",
+    "name": "Duotone Image Generator",
+    "shortDesc": "Map image shadows and highlights onto two custom colors with adjustable contrast."
+  },
+  {
+    "slug": "edge-detection",
+    "category": "images",
+    "name": "Edge Detection (Sobel)",
+    "shortDesc": "Highlight object contours and gradients using a 3x3 Sobel convolution kernel with threshold and color modes."
+  },
+  {
+    "slug": "emboss-image",
+    "category": "images",
+    "name": "Emboss Image",
+    "shortDesc": "Create directional 3D bas-relief textures using a configurable 3x3 emboss convolution filter."
+  },
+  {
+    "slug": "film-grain",
+    "category": "images",
+    "name": "Film Grain Effect",
+    "shortDesc": "Add authentic analog monochrome or color film grain with tunable intensity and grain size."
+  },
+  {
+    "slug": "gamma-correction",
+    "category": "images",
+    "name": "Gamma Correction",
+    "shortDesc": "Adjust midtone luminance accurately using a 256-step gamma lookup table without clipping highlights."
+  },
+  {
+    "slug": "grayscale-image",
+    "category": "images",
+    "name": "Grayscale Image Converter",
+    "shortDesc": "Convert photos to black and white using Rec.709 luminance, average, lightness, or single-channel modes."
+  },
+  {
+    "slug": "green-screen-remover",
+    "category": "images",
+    "name": "Green Screen Remover",
+    "shortDesc": "Remove chroma-key green or blue backdrops with edge feathering and spill suppression to transparent PNG."
+  },
+  {
+    "slug": "halftone-generator",
+    "category": "images",
+    "name": "Halftone Dot Generator",
+    "shortDesc": "Transform photos into rotated monochrome or CMYK print halftone dot screens."
+  },
+  {
+    "slug": "hue-shift",
+    "category": "images",
+    "name": "Hue, Saturation & Lightness",
+    "shortDesc": "Rotate image hues across 360 degrees and fine-tune HSL saturation and lightness locally."
+  },
+  {
+    "slug": "image-color-blindness",
+    "category": "images",
+    "name": "Image Color Blindness Simulator",
+    "shortDesc": "Preview how images appear under protanopia, deuteranopia, tritanopia, and achromatopsia."
+  },
+  {
+    "slug": "image-effects",
+    "category": "images",
+    "name": "Image Effects Studio",
+    "shortDesc": "Combine brightness, contrast, saturation, blur, sharpen, sepia, vignette, and film grain in one pipeline."
+  },
+  {
+    "slug": "image-filters",
+    "category": "images",
+    "name": "Image Filter Presets",
+    "shortDesc": "Apply curated one-click photo filters like Vivid, Noir, Vintage, Cyberpunk, and Blueprint with intensity control."
+  },
+  {
+    "slug": "image-palette",
+    "category": "images",
+    "name": "Image Palette Generator",
+    "shortDesc": "Build balanced color palettes from any picture and copy CSS custom properties or JSON swatches."
+  },
+  {
+    "slug": "image-pixelate",
+    "category": "images",
+    "name": "Pixelate Image",
+    "shortDesc": "Create square or circular mosaic pixelation effects for censoring faces, text, or stylized graphics."
+  },
+  {
+    "slug": "invert-image",
+    "category": "images",
+    "name": "Invert Image Colors",
+    "shortDesc": "Flip RGB channels to produce film negatives or high-contrast inverted graphics with blend control."
+  },
+  {
+    "slug": "photo-to-sketch",
+    "category": "images",
+    "name": "Photo to Pencil Sketch",
+    "shortDesc": "Convert photographs into hand-drawn pencil sketches using Gaussian blur and Color Dodge blending."
+  },
+  {
+    "slug": "pixel-art-maker",
+    "category": "images",
+    "name": "Pixel Art Maker",
+    "shortDesc": "Turn any image into retro 8-bit pixel art with median-cut palette quantization and Floyd-Steinberg dithering."
+  },
+  {
+    "slug": "posterize-image",
+    "category": "images",
+    "name": "Posterize Image",
+    "shortDesc": "Reduce tonal steps per color channel for crisp graphic poster and pop-art banding effects."
+  },
+  {
+    "slug": "remove-background",
+    "category": "images",
+    "name": "Remove Image Background",
+    "shortDesc": "Strip uniform or clicked background regions via corner sampling and feathered flood fill to transparent PNG."
+  },
+  {
+    "slug": "remove-white-background",
+    "category": "images",
+    "name": "Remove White Background",
+    "shortDesc": "Make white paper or studio backdrops transparent with contiguous flood-fill or global threshold modes."
+  },
+  {
+    "slug": "sepia-filter",
+    "category": "images",
+    "name": "Sepia Tone Filter",
+    "shortDesc": "Apply warm archival sepia toning to photos with adjustable blend intensity."
+  },
+  {
+    "slug": "sharpen-image",
+    "category": "images",
+    "name": "Sharpen Image",
+    "shortDesc": "Enhance fine details and edge crispness using a tunable 3x3 sharpen convolution kernel."
+  },
+  {
+    "slug": "signature-extractor",
+    "category": "images",
+    "name": "Signature Extractor",
+    "shortDesc": "Isolate handwritten signatures from photographed paper onto a clean transparent PNG with optional ink recoloring."
+  },
+  {
+    "slug": "solarize-image",
+    "category": "images",
+    "name": "Solarize Image",
+    "shortDesc": "Apply classic darkroom Sabattier solarization by inverting pixel channels past a luminance threshold."
+  },
+  {
+    "slug": "threshold-image",
+    "category": "images",
+    "name": "Threshold Image (Binary & Otsu)",
+    "shortDesc": "Binarize images using manual, automatic Otsu variance, or adaptive local thresholding with custom colors."
+  },
+  {
+    "slug": "vignette-effect",
+    "category": "images",
+    "name": "Vignette Effect",
+    "shortDesc": "Add smooth radial edge shading with configurable intensity, inner radius, softness, and tint color."
+  },
+  {
+    "slug": "add-caption",
+    "category": "images",
+    "name": "Add Caption to Image",
+    "shortDesc": "Attach a clean top or bottom caption bar with custom colors, padding, and font size to any photo."
+  },
+  {
+    "slug": "add-text-to-image",
+    "category": "images",
+    "name": "Add Text to Image",
+    "shortDesc": "Place multiple styled text overlays anywhere on an image with background badges and instant PNG/JPG export."
+  },
+  {
+    "slug": "app-icon-generator",
+    "category": "images",
+    "name": "App Icon Generator",
+    "shortDesc": "Generate multi-size PNG app icons, web manifest, and favicon.ico bundled into a single ZIP archive."
+  },
+  {
+    "slug": "browser-mockup",
+    "category": "images",
+    "name": "Browser Window Mockup",
+    "shortDesc": "Wrap screenshots in a crisp vector browser frame with custom URL bar, gradient backdrop, and PNG download."
+  },
+  {
+    "slug": "contact-sheet",
+    "category": "images",
+    "name": "Photo Contact Sheet Maker",
+    "shortDesc": "Arrange multiple images into a labeled grid contact sheet with configurable columns, gaps, and backgrounds."
+  },
+  {
+    "slug": "favicon-generator",
+    "category": "images",
+    "name": "Favicon Generator",
+    "shortDesc": "Create standard favicon PNG sizes, multi-resolution favicon.ico, manifest, and HTML link tags in one ZIP."
+  },
+  {
+    "slug": "image-border",
+    "category": "images",
+    "name": "Image Border & Frame",
+    "shortDesc": "Add neo-brutalist, gallery matte, or Polaroid-style borders with rounded corners and custom outer padding."
+  },
+  {
+    "slug": "image-combine",
+    "category": "images",
+    "name": "Combine Images",
+    "shortDesc": "Merge multiple images horizontally, vertically, or in a grid with alignment, spacing, and scale matching."
+  },
+  {
+    "slug": "image-compare",
+    "category": "images",
+    "name": "Image Compare Slider",
+    "shortDesc": "Inspect two images side-by-side with an interactive split-slider overlay and exportable comparison PNG."
+  },
+  {
+    "slug": "image-metadata",
+    "category": "images",
+    "name": "Image EXIF & Metadata Viewer",
+    "shortDesc": "Inspect camera, exposure, GPS, IPTC, XMP, and dimension metadata locally with zero file uploads."
+  },
+  {
+    "slug": "image-redact",
+    "category": "images",
+    "name": "Image Redact Tool",
+    "shortDesc": "Draw solid black, blur, or pixelate redaction boxes directly onto images and bake them permanently into PNG."
+  },
+  {
+    "slug": "image-to-ascii",
+    "category": "images",
+    "name": "Image to ASCII Art",
+    "shortDesc": "Convert photos and graphics into customizable ASCII character art with adjustable width, charset, and inversion."
+  },
+  {
+    "slug": "image-watermark",
+    "category": "images",
+    "name": "Image Watermark Maker",
+    "shortDesc": "Protect images with tiled diagonal or corner text watermarks using custom opacity, angle, and spacing."
+  },
+  {
+    "slug": "laptop-mockup",
+    "category": "images",
+    "name": "Laptop Device Mockup",
+    "shortDesc": "Showcase app screenshots inside a vector laptop bezel and chassis over customizable gradient backdrops."
+  },
+  {
+    "slug": "macos-window-frame",
+    "category": "images",
+    "name": "macOS Window Frame",
+    "shortDesc": "Frame screenshots with a light or dark macOS titlebar, traffic-light controls, shadow, and backdrop gradient."
+  },
+  {
+    "slug": "meme-generator",
+    "category": "images",
+    "name": "Meme Generator",
+    "shortDesc": "Create classic bold outlined top-and-bottom meme captions on uploaded or sample images in seconds."
+  },
+  {
+    "slug": "phone-mockup",
+    "category": "images",
+    "name": "Phone Device Mockup",
+    "shortDesc": "Place mobile screenshots into a vector smartphone frame with Dynamic Island, backdrop gradient, and PNG export."
+  },
+  {
+    "slug": "photo-editor",
+    "category": "images",
+    "name": "Photo Editor",
+    "shortDesc": "Adjust brightness, contrast, saturation, blur, crop, rotate, flip, brush draw, and text annotations with undo/redo."
+  },
+  {
+    "slug": "placeholder-image",
+    "category": "images",
+    "name": "Placeholder Image Generator",
+    "shortDesc": "Generate custom-sized SVG and PNG placeholder graphics with solid, grid, diagonal, or checker patterns."
+  },
+  {
+    "slug": "remove-metadata",
+    "category": "images",
+    "name": "Remove Image Metadata",
+    "shortDesc": "Strip EXIF, GPS, XMP, and PNG text chunks cleanly at the binary level or via fresh canvas re-encoding."
+  },
+  {
+    "slug": "screenshot-stitch-horizontal",
+    "category": "images",
+    "name": "Stitch Screenshots Horizontally",
+    "shortDesc": "Join multiple screenshots side-by-side horizontally with optional height matching, spacing, and alignment."
+  },
+  {
+    "slug": "screenshot-stitch-vertical",
+    "category": "images",
+    "name": "Stitch Screenshots Vertically",
+    "shortDesc": "Combine scrolling or multi-part screenshots vertically into one seamless image with clean alignment."
+  },
+  {
+    "slug": "screenshot-studio",
+    "category": "images",
+    "name": "Screenshot Studio",
+    "shortDesc": "Beautify screenshots with neo-brutalist frames, gradient backdrops, rounded corners, and deep shadows."
+  },
+  {
+    "slug": "text-favicon",
+    "category": "images",
+    "name": "Text & Emoji Favicon Maker",
+    "shortDesc": "Design crisp text, monogram, or emoji favicons and export as SVG, PNG, and multi-size ICO."
+  },
+  {
+    "slug": "windows-window-frame",
+    "category": "images",
+    "name": "Windows Window Frame",
+    "shortDesc": "Wrap screenshots in a clean Windows 11 desktop window chrome with custom title, theme, and gradient backdrop."
+  },
+  {
+    "slug": "audio-converter",
+    "category": "media",
+    "name": "Audio Format Converter",
+    "shortDesc": "Convert audio tracks between 16-bit, 24-bit, and 32-bit float WAV PCM or browser-supported WebM/Opus offline."
+  },
+  {
+    "slug": "audio-fade",
+    "category": "media",
+    "name": "Audio Fade In & Out",
+    "shortDesc": "Apply smooth linear, exponential, or S-curve fade-in and fade-out envelopes to any audio track."
+  },
+  {
+    "slug": "audio-inspector",
+    "category": "media",
+    "name": "Audio File Inspector",
+    "shortDesc": "Inspect WAV, MP3, FLAC, OGG, and M4A container headers alongside peak, RMS, and LUFS loudness metrics."
+  },
+  {
+    "slug": "audio-joiner",
+    "category": "media",
+    "name": "Audio Joiner & Merger",
+    "shortDesc": "Concatenate multiple audio files into a seamless track with optional equal-power crossfade transitions."
+  },
+  {
+    "slug": "audio-pitch",
+    "category": "media",
+    "name": "Audio Pitch Shifter",
+    "shortDesc": "Shift audio pitch up or down in semitones using WSOLA overlap-add synthesis without changing duration."
+  },
+  {
+    "slug": "audio-spectrogram",
+    "category": "media",
+    "name": "Audio Spectrogram Visualizer",
+    "shortDesc": "Compute a Hann-windowed radix-2 FFT spectrogram and export high-resolution Viridis or Magma PNG charts."
+  },
+  {
+    "slug": "audio-speed",
+    "category": "media",
+    "name": "Audio Playback Speed Changer",
+    "shortDesc": "Speed up or slow down audio playback via cubic-interpolated resampling and export as WAV."
+  },
+  {
+    "slug": "audio-tempo",
+    "category": "media",
+    "name": "Audio Tempo Time-Stretcher",
+    "shortDesc": "Adjust audio tempo independently of pitch using waveform similarity overlap-add (WSOLA) time-stretching."
+  },
+  {
+    "slug": "audio-trimmer",
+    "category": "media",
+    "name": "Audio Trimmer & Cutter",
+    "shortDesc": "Trim audio tracks to exact start and end timestamps with an interactive waveform preview and WAV export."
+  },
+  {
+    "slug": "audio-volume",
+    "category": "media",
+    "name": "Audio Volume & Peak Limiter",
+    "shortDesc": "Boost or attenuate audio gain in decibels with an integrated peak limiter to prevent digital clipping."
+  },
+  {
+    "slug": "audio-waveform",
+    "category": "media",
+    "name": "Audio Waveform Image Generator",
+    "shortDesc": "Render customizable waveform bars or line art from any audio file and export crisp PNG graphics."
+  },
+  {
+    "slug": "binaural-beats",
+    "category": "media",
+    "name": "Binaural Beats Synthesizer",
+    "shortDesc": "Generate stereo binaural beat frequencies from configurable carrier and beat Hz values with WAV export."
+  },
+  {
+    "slug": "dtmf-generator",
+    "category": "media",
+    "name": "DTMF Tone Keypad Generator",
+    "shortDesc": "Synthesize standard ITU-T dual-tone multi-frequency keypad sequences (0-9, *, #, A-D) as playable WAV audio."
+  },
+  {
+    "slug": "extract-audio",
+    "category": "media",
+    "name": "Extract Audio from Video",
+    "shortDesc": "Decode audio tracks directly from local video or media files via Web Audio API and export lossless WAV."
+  },
+  {
+    "slug": "frequency-sweep",
+    "category": "media",
+    "name": "Frequency Sweep & Chirp Generator",
+    "shortDesc": "Synthesize linear or logarithmic frequency sweeps from 20 Hz to 20 kHz for speaker and acoustic testing."
+  },
+  {
+    "slug": "metronome",
+    "category": "media",
+    "name": "Online Metronome & Tap Tempo",
+    "shortDesc": "Keep steady time with customizable BPM, accented time signatures, tap-tempo detection, and Web Audio clicks."
+  },
+  {
+    "slug": "noise-generator",
+    "category": "media",
+    "name": "White, Pink & Brown Noise Generator",
+    "shortDesc": "Synthesize deterministic white, pink, or brown noise for focus, masking, or acoustic calibration with WAV export."
+  },
+  {
+    "slug": "normalize-audio",
+    "category": "media",
+    "name": "Audio Loudness Normalizer",
+    "shortDesc": "Normalize audio levels by peak or RMS target dBFS locally in your browser without clipping."
+  },
+  {
+    "slug": "remove-silence",
+    "category": "media",
+    "name": "Silence Remover & Auto-Trimmer",
+    "shortDesc": "Automatically detect and trim quiet pauses below a decibel threshold and minimum duration."
+  },
+  {
+    "slug": "reverse-audio",
+    "category": "media",
+    "name": "Reverse Audio",
+    "shortDesc": "Reverse any audio sample buffer backward in time with instant playback preview and WAV download."
+  },
+  {
+    "slug": "stereo-to-mono",
+    "category": "media",
+    "name": "Stereo to Mono Converter",
+    "shortDesc": "Downmix stereo audio to mono using L+R sum, left-only, right-only, or L-R difference channels."
+  },
+  {
+    "slug": "tone-generator",
+    "category": "media",
+    "name": "Signal & Tone Generator",
+    "shortDesc": "Generate pure sine, square, sawtooth, or triangle oscillator waveforms at exact frequencies with WAV export."
+  },
+  {
+    "slug": "voice-recorder",
+    "category": "media",
+    "name": "Browser Voice Recorder",
+    "shortDesc": "Record microphone audio with a live waveform scope and export WAV or WebM recordings offline."
+  },
+  {
+    "slug": "gif-frames",
+    "category": "media",
+    "name": "GIF Frame Extractor",
+    "shortDesc": "Decode animated GIFs frame by frame into individual PNG images with timestamps, delays, and one-click ZIP download."
+  },
+  {
+    "slug": "gif-maker-media",
+    "category": "media",
+    "name": "GIF Maker Studio",
+    "shortDesc": "Assemble multiple images or frames into a looping animated GIF with custom frame rate, width, and palette colors."
+  },
+  {
+    "slug": "mute-video",
+    "category": "media",
+    "name": "Mute Video (Remove Audio)",
+    "shortDesc": "Strip the audio track from any video locally in your browser and export a silent WebM or MP4 file."
+  },
+  {
+    "slug": "screen-recorder",
+    "category": "media",
+    "name": "Screen Recorder",
+    "shortDesc": "Record your screen, window, or browser tab locally with optional microphone audio and instant WebM download."
+  },
+  {
+    "slug": "video-compress",
+    "category": "media",
+    "name": "Video Compressor",
+    "shortDesc": "Reduce video file size directly in your browser by adjusting target bitrate, resolution scale, and frame rate."
+  },
+  {
+    "slug": "video-converter",
+    "category": "media",
+    "name": "Video Format Converter",
+    "shortDesc": "Re-encode videos between browser-supported WebM (VP9/VP8) and MP4 containers locally with zero uploads."
+  },
+  {
+    "slug": "video-crop",
+    "category": "media",
+    "name": "Video Cropper",
+    "shortDesc": "Crop videos to custom pixel bounds or 16:9, 9:16, 1:1, and 4:3 aspect presets directly inside your browser."
+  },
+  {
+    "slug": "video-frames",
+    "category": "media",
+    "name": "Video Frame Extractor",
+    "shortDesc": "Capture high-resolution still frames across any video timestamp range as individual PNG/JPG files or a ZIP archive."
+  },
+  {
+    "slug": "video-inspector",
+    "category": "media",
+    "name": "Video Metadata & Box Inspector",
+    "shortDesc": "Parse binary MP4/ISOBMFF boxes and WebM/EBML headers alongside resolution, duration, aspect ratio, and bitrate."
+  },
+  {
+    "slug": "video-resize",
+    "category": "media",
+    "name": "Video Resizer",
+    "shortDesc": "Scale videos to 1080p, 720p, 480p, 360p, or custom dimensions with aspect-ratio lock locally in your browser."
+  },
+  {
+    "slug": "video-rotate",
+    "category": "media",
+    "name": "Video Rotator & Flipper",
+    "shortDesc": "Rotate videos by 90°, 180°, or 270° and mirror horizontally or vertically with local canvas re-encoding."
+  },
+  {
+    "slug": "video-speed",
+    "category": "media",
+    "name": "Video Speed Changer",
+    "shortDesc": "Speed up or slow down video playback from 0.25x to 4x and export the retimed clip directly in your browser."
+  },
+  {
+    "slug": "video-thumbnails",
+    "category": "media",
+    "name": "Video Thumbnail & Contact Sheet",
+    "shortDesc": "Generate timestamped video thumbnail grids and downloadable contact sheets or ZIP bundles locally."
+  },
+  {
+    "slug": "video-to-gif",
+    "category": "media",
+    "name": "Video to GIF Converter",
+    "shortDesc": "Convert any video clip or trimmed range into an optimized animated GIF with custom FPS, width, and palette colors."
+  },
+  {
+    "slug": "video-trim",
+    "category": "media",
+    "name": "Video Trimmer",
+    "shortDesc": "Trim video clips to exact start and end timestamps locally in your browser and download the clipped video."
+  },
+  {
+    "slug": "webcam-photo",
+    "category": "media",
+    "name": "Webcam Photo Booth",
+    "shortDesc": "Snap photos from your webcam locally with mirror toggle, live visual filters, countdown timer, and PNG/JPG export."
+  },
+  {
+    "slug": "webcam-recorder",
+    "category": "media",
+    "name": "Webcam Video Recorder",
+    "shortDesc": "Record video and microphone audio from your webcam directly in your browser with mirror preview and WebM download."
+  },
+  {
+    "slug": "pdf-booklet",
+    "category": "pdf",
+    "name": "PDF Booklet Imposition",
+    "shortDesc": "Arrange PDF pages into saddle-stitch 2-up booklet signatures padded to multiples of four."
+  },
+  {
+    "slug": "pdf-crop",
+    "category": "pdf",
+    "name": "Crop PDF Pages",
+    "shortDesc": "Trim unwanted top, right, bottom, and left page margins cleanly in points, millimeters, or inches."
+  },
+  {
+    "slug": "pdf-delete-blank",
+    "category": "pdf",
+    "name": "Remove Blank PDF Pages",
+    "shortDesc": "Detect and delete empty or blank scanned pages using local text and pixel variance analysis."
+  },
+  {
+    "slug": "pdf-delete-pages",
+    "category": "pdf",
+    "name": "Delete PDF Pages",
+    "shortDesc": "Select specific pages or page ranges from a PDF thumbnail grid and export the remaining document."
+  },
+  {
+    "slug": "pdf-duplicate",
+    "category": "pdf",
+    "name": "Duplicate PDF Pages",
+    "shortDesc": "Clone selected PDF pages or repeat an entire document multiple times in one local pass."
+  },
+  {
+    "slug": "pdf-extract",
+    "category": "pdf",
+    "name": "Extract PDF Pages",
+    "shortDesc": "Pick individual pages or custom page ranges to build a clean standalone PDF document."
+  },
+  {
+    "slug": "pdf-extract-odd-even",
+    "category": "pdf",
+    "name": "Extract Odd or Even PDF Pages",
+    "shortDesc": "Separate odd-numbered and even-numbered PDF pages into individual files or a combined ZIP."
+  },
+  {
+    "slug": "pdf-flatten",
+    "category": "pdf",
+    "name": "Flatten PDF Forms & Layers",
+    "shortDesc": "Flatten interactive AcroForm fields or bake pages into static rasterized PDF sheets offline."
+  },
+  {
+    "slug": "pdf-interleave",
+    "category": "pdf",
+    "name": "Interleave Two PDFs",
+    "shortDesc": "Alternate pages from two PDF files with optional reverse-order B stream for duplex scanner feeds."
+  },
+  {
+    "slug": "pdf-margins",
+    "category": "pdf",
+    "name": "Add PDF Margins",
+    "shortDesc": "Expand PDF page canvases with custom top, right, bottom, and left padding and background fill."
+  },
+  {
+    "slug": "pdf-merge",
+    "category": "pdf",
+    "name": "Merge PDF",
+    "shortDesc": "Combine multiple PDF documents in custom order with optional per-file page range selection."
+  },
+  {
+    "slug": "pdf-n-up",
+    "category": "pdf",
+    "name": "PDF N-Up Grid Layout",
+    "shortDesc": "Impose 2, 4, 6, or 9 PDF pages per sheet on A4 or Letter paper with configurable gutters."
+  },
+  {
+    "slug": "pdf-organizer",
+    "category": "pdf",
+    "name": "Visual PDF Page Organizer",
+    "shortDesc": "Reorder, rotate, duplicate, insert blank pages, and remove pages using live local thumbnails."
+  },
+  {
+    "slug": "pdf-reorder",
+    "category": "pdf",
+    "name": "Reorder PDF Pages",
+    "shortDesc": "Drag and drop or step-move PDF page thumbnails into any custom sequence and save locally."
+  },
+  {
+    "slug": "pdf-resize",
+    "category": "pdf",
+    "name": "Resize PDF Page Dimensions",
+    "shortDesc": "Scale and center PDF pages to A4, Letter, Legal, A3, A5, Tabloid, or custom dimensions."
+  },
+  {
+    "slug": "pdf-reverse",
+    "category": "pdf",
+    "name": "Reverse PDF Page Order",
+    "shortDesc": "Flip all pages of a PDF document from last to first in a single instant local operation."
+  },
+  {
+    "slug": "pdf-rotate",
+    "category": "pdf",
+    "name": "Rotate PDF Pages",
+    "shortDesc": "Rotate all pages or individual pages by 90, 180, or 270 degrees with live angle previews."
+  },
+  {
+    "slug": "pdf-split",
+    "category": "pdf",
+    "name": "Split PDF",
+    "shortDesc": "Split a PDF by custom page ranges, every N pages, or into single pages with one-click ZIP export."
+  },
+  {
+    "slug": "pdf-to-images",
+    "category": "pdf",
+    "name": "PDF to Images Converter",
+    "shortDesc": "Render PDF pages into PNG, JPG, or WebP images at selectable DPI scale and export all pages as a ZIP."
+  },
+  {
+    "slug": "pdf-to-png",
+    "category": "pdf",
+    "name": "PDF to PNG Converter",
+    "shortDesc": "Rasterize PDF pages into lossless PNG images with optional transparency and batch ZIP download."
+  },
+  {
+    "slug": "pdf-to-jpg",
+    "category": "pdf",
+    "name": "PDF to JPG Converter",
+    "shortDesc": "Convert PDF pages into compressed JPEG images with adjustable quality and 1x/2x/3x scale plus ZIP export."
+  },
+  {
+    "slug": "pdf-to-webp",
+    "category": "pdf",
+    "name": "PDF to WebP Converter",
+    "shortDesc": "Convert PDF pages into lightweight WebP images at 1x/2x/3x scale with quality control and ZIP archive export."
+  },
+  {
+    "slug": "pdf-screenshot",
+    "category": "pdf",
+    "name": "PDF Page Screenshot",
+    "shortDesc": "Capture high-resolution PNG, JPG, or WebP snapshots of PDF pages at 1x, 2x, or 3x scale locally."
+  },
+  {
+    "slug": "pdf-images",
+    "category": "pdf",
+    "name": "Extract Images from PDF",
+    "shortDesc": "Extract embedded raster images from PDF pages via PDF.js operator inspection and download individually or as ZIP."
+  },
+  {
+    "slug": "pdf-to-text",
+    "category": "pdf",
+    "name": "PDF to Text Extractor",
+    "shortDesc": "Extract clean, reading-order plain text with paragraph reconstruction from any PDF locally."
+  },
+  {
+    "slug": "pdf-to-html",
+    "category": "pdf",
+    "name": "PDF to HTML Converter",
+    "shortDesc": "Reconstruct headings, paragraphs, and lists from PDF text positions into sanitized, downloadable HTML."
+  },
+  {
+    "slug": "images-to-pdf",
+    "category": "pdf",
+    "name": "Images to PDF Converter",
+    "shortDesc": "Combine PNG, JPG, WebP, and other images into a multi-page PDF with custom page size, orientation, and margins."
+  },
+  {
+    "slug": "text-to-pdf",
+    "category": "pdf",
+    "name": "Text to PDF Converter",
+    "shortDesc": "Convert plain text into a paginated A4 or US Letter PDF with selectable fonts, margins, and line spacing."
+  },
+  {
+    "slug": "markdown-to-pdf",
+    "category": "pdf",
+    "name": "Markdown to PDF Converter",
+    "shortDesc": "Typeset Markdown documents with headings, inline emphasis, lists, and code blocks into downloadable PDFs."
+  },
+  {
+    "slug": "html-to-pdf",
+    "category": "pdf",
+    "name": "HTML to PDF Converter",
+    "shortDesc": "Sanitize HTML with DOMPurify and convert headings, lists, quotes, and code blocks into a multi-page PDF."
+  },
+  {
+    "slug": "docx-to-pdf",
+    "category": "pdf",
+    "name": "DOCX to PDF Converter",
+    "shortDesc": "Parse Word (.docx) files locally via Mammoth and typeset styled multi-page PDFs in your browser."
+  },
+  {
+    "slug": "pptx-to-pdf",
+    "category": "pdf",
+    "name": "PPTX to PDF Converter",
+    "shortDesc": "Unzip PowerPoint (.pptx) decks locally, parse slide XML and speaker notes, and export 16:9 PDF slides."
+  },
+  {
+    "slug": "pdf-attachments",
+    "category": "pdf",
+    "name": "PDF Attachments Manager",
+    "shortDesc": "Inspect, extract, and download embedded files inside any PDF or attach new local files."
+  },
+  {
+    "slug": "pdf-change-password",
+    "category": "pdf",
+    "name": "Change PDF Password",
+    "shortDesc": "Unlock an encrypted PDF with its current password and re-encrypt it with updated credentials and permissions."
+  },
+  {
+    "slug": "pdf-color-space",
+    "category": "pdf",
+    "name": "PDF Color Space Inspector",
+    "shortDesc": "Detect DeviceRGB, DeviceCMYK, DeviceGray, ICCBased, and vector color operators across every page."
+  },
+  {
+    "slug": "pdf-compare",
+    "category": "pdf",
+    "name": "Compare Two PDFs",
+    "shortDesc": "Compare two PDF documents side-by-side with visual pixel-diff canvases and line-by-line text diffs."
+  },
+  {
+    "slug": "pdf-compress",
+    "category": "pdf",
+    "name": "Compress PDF",
+    "shortDesc": "Shrink PDF file size locally using Screen 72dpi, Ebook 150dpi, or lossless object-stream presets."
+  },
+  {
+    "slug": "pdf-fonts",
+    "category": "pdf",
+    "name": "PDF Font Inspector",
+    "shortDesc": "List all embedded and subset fonts, subtypes, encodings, and page usage inside a PDF document."
+  },
+  {
+    "slug": "pdf-inspector",
+    "category": "pdf",
+    "name": "PDF Inspector",
+    "shortDesc": "Run a comprehensive local audit of PDF metadata, structure, fonts, page sizes, colors, and stream bytes."
+  },
+  {
+    "slug": "pdf-page-counter",
+    "category": "pdf",
+    "name": "PDF Page Counter",
+    "shortDesc": "Count PDF pages instantly and review portrait, landscape, and file-size summaries offline."
+  },
+  {
+    "slug": "pdf-page-dimensions",
+    "category": "pdf",
+    "name": "PDF Page Dimensions",
+    "shortDesc": "Measure every page in points, millimeters, and inches with rotation, orientation, and paper size matching."
+  },
+  {
+    "slug": "pdf-presentation",
+    "category": "pdf",
+    "name": "PDF Presentation Mode",
+    "shortDesc": "Present PDF slides in distraction-free fullscreen with keyboard navigation and a built-in speaker timer."
+  },
+  {
+    "slug": "pdf-protect",
+    "category": "pdf",
+    "name": "Protect PDF",
+    "shortDesc": "Encrypt any PDF locally with an open user password, optional owner password, and permission flags."
+  },
+  {
+    "slug": "pdf-remove-metadata",
+    "category": "pdf",
+    "name": "Remove PDF Metadata",
+    "shortDesc": "Strip Info dictionary attributes and XMP metadata streams from PDFs for clean private sharing."
+  },
+  {
+    "slug": "pdf-restrict",
+    "category": "pdf",
+    "name": "Restrict PDF Permissions",
+    "shortDesc": "Lock printing, copying, editing, and form-filling permissions with an owner password and zero open prompt."
+  },
+  {
+    "slug": "pdf-size-analyzer",
+    "category": "pdf",
+    "name": "PDF Size Analyzer",
+    "shortDesc": "Break down how many bytes a PDF spends on images, fonts, page content streams, metadata, and structure."
+  },
+  {
+    "slug": "pdf-structure",
+    "category": "pdf",
+    "name": "PDF Structure Tree",
+    "shortDesc": "Explore the internal PDF Catalog, Pages tree, Outlines, AcroForm fields, and indirect object counts."
+  },
+  {
+    "slug": "pdf-unlock",
+    "category": "pdf",
+    "name": "Unlock PDF",
+    "shortDesc": "Authenticate a password-protected PDF locally and export a clean unlocked copy with no password prompt."
+  },
+  {
+    "slug": "pdf-version",
+    "category": "pdf",
+    "name": "PDF Version Checker",
+    "shortDesc": "Inspect the PDF header version, catalog /Version override, linearization, and XRef stream structure."
+  },
+  {
+    "slug": "pdf-viewer",
+    "category": "pdf",
+    "name": "PDF Viewer",
+    "shortDesc": "Read multi-page PDFs directly in your browser with zoom controls, page navigation, and full-text search."
+  },
+  {
+    "slug": "pdf-word-counter",
+    "category": "pdf",
+    "name": "PDF Word Counter",
+    "shortDesc": "Count words, characters, lines, and estimated reading time per page across any PDF document."
+  },
+  {
+    "slug": "pdf-add-date",
+    "category": "pdf",
+    "name": "Add Date to PDF",
+    "shortDesc": "Stamp formatted dates and custom labels onto selected PDF pages with configurable position, font size, and border box."
+  },
+  {
+    "slug": "pdf-annotate",
+    "category": "pdf",
+    "name": "PDF Annotator",
+    "shortDesc": "Highlight passages, sketch freehand ink, and draw rectangles, circles, arrows, and text notes directly onto PDF pages."
+  },
+  {
+    "slug": "pdf-bates",
+    "category": "pdf",
+    "name": "PDF Bates Numbering",
+    "shortDesc": "Apply sequential legal Bates numbers with custom prefix, zero-padded digits, suffix, and corner placement across PDF pages."
+  },
+  {
+    "slug": "pdf-editor",
+    "category": "pdf",
+    "name": "PDF Editor",
+    "shortDesc": "Add text boxes, freehand drawings, shapes, highlights, and signatures onto any PDF page with full undo/redo and clean export."
+  },
+  {
+    "slug": "pdf-header-footer",
+    "category": "pdf",
+    "name": "PDF Header & Footer",
+    "shortDesc": "Insert customizable left, center, and right headers and footers with dynamic page, total, date, and title tokens."
+  },
+  {
+    "slug": "pdf-page-numbers",
+    "category": "pdf",
+    "name": "PDF Page Numbers",
+    "shortDesc": "Add Arabic or Roman page numbers in 6 corner or center positions with start offset and first-page skip options."
+  },
+  {
+    "slug": "pdf-redact",
+    "category": "pdf",
+    "name": "PDF Redact",
+    "shortDesc": "Search text or draw redaction boxes and permanently rasterize redacted pages at 200+ DPI so zero hidden text remains."
+  },
+  {
+    "slug": "pdf-sign",
+    "category": "pdf",
+    "name": "Sign PDF",
+    "shortDesc": "Draw, type, or upload a PNG signature and place it accurately on any PDF page before exporting locally."
+  },
+  {
+    "slug": "pdf-studio",
+    "category": "pdf",
+    "name": "PDF Studio",
+    "shortDesc": "All-in-one PDF workspace to annotate, sign, add text, rotate, reorder, and delete pages offline in your browser."
+  },
+  {
+    "slug": "pdf-watermark",
+    "category": "pdf",
+    "name": "PDF Watermark",
+    "shortDesc": "Stamp diagonal, centered, or tiled text watermarks onto PDF pages with custom opacity, color, rotation, and page range."
+  },
+  {
+    "slug": "xlsx-to-pdf",
+    "category": "pdf",
+    "name": "Excel to PDF",
+    "shortDesc": "Convert XLSX and CSV spreadsheets to PDF on your device."
+  },
+  {
+    "slug": "decrypt-file",
+    "category": "security",
+    "name": "Decrypt File",
+    "shortDesc": "Decrypt .jkenc binary archives locally using AES-256-GCM and PBKDF2-SHA256 with original filename restoration."
+  },
+  {
+    "slug": "decrypt-text",
+    "category": "security",
+    "name": "Decrypt Text",
+    "shortDesc": "Decrypt Base64 or armored AES-256-GCM messages derived with PBKDF2-SHA256 completely inside your browser."
+  },
+  {
+    "slug": "encrypt-file",
+    "category": "security",
+    "name": "Encrypt File",
+    "shortDesc": "Encrypt any local file into a self-describing .jkenc archive with AES-256-GCM and 250,000 PBKDF2-SHA256 rounds."
+  },
+  {
+    "slug": "encrypt-text",
+    "category": "security",
+    "name": "Encrypt Text",
+    "shortDesc": "Encrypt sensitive text locally using Web Crypto AES-256-GCM and PBKDF2-SHA256 with random salt and IV."
+  },
+  {
+    "slug": "exif-remover",
+    "category": "security",
+    "name": "EXIF Metadata Remover",
+    "shortDesc": "Losslessly strip JPEG APP1–APP15/COM segments and PNG metadata chunks (eXIf, tEXt, zTXt, iTXt) without re-compression."
+  },
+  {
+    "slug": "exif-viewer",
+    "category": "security",
+    "name": "EXIF Metadata Viewer",
+    "shortDesc": "Inspect EXIF, GPS coordinates, IPTC, XMP, and camera settings embedded inside photos locally."
+  },
+  {
+    "slug": "file-hash",
+    "category": "security",
+    "name": "File Checksum & Hash",
+    "shortDesc": "Compute MD5, SHA-1, SHA-256, SHA-384, and SHA-512 checksums on local files and verify against expected digests."
+  },
+  {
+    "slug": "jwt-inspect",
+    "category": "security",
+    "name": "JWT Security Inspector",
+    "shortDesc": "Audit JSON Web Token headers, claims, security risks, and verify HMAC, RSA, ECDSA, or EdDSA signatures."
+  },
+  {
+    "slug": "key-pair-generator",
+    "category": "security",
+    "name": "Key Pair Generator",
+    "shortDesc": "Generate RSA-OAEP, RSA-PSS, ECDSA (P-256/P-384), and Ed25519 key pairs in SPKI/PKCS#8 PEM and JWK formats."
+  },
+  {
+    "slug": "passphrase-generator",
+    "category": "security",
+    "name": "Passphrase Generator",
+    "shortDesc": "Create high-entropy, memorable multi-word passphrases using crypto.getRandomValues and customizable separators."
+  },
+  {
+    "slug": "password-generator",
+    "category": "security",
+    "name": "Password Generator",
+    "shortDesc": "Generate cryptographically random passwords with character class guarantees, ambiguity filtering, and entropy meter."
+  },
+  {
+    "slug": "pin-generator",
+    "category": "security",
+    "name": "PIN Generator",
+    "shortDesc": "Generate random numeric PIN codes with optional guards against repeated and sequential digit patterns."
+  },
+  {
+    "slug": "random-base64",
+    "category": "security",
+    "name": "Random Base64 Generator",
+    "shortDesc": "Generate cryptographically random byte sequences formatted as standard Base64 or URL-safe Base64URL strings."
+  },
+  {
+    "slug": "random-hex",
+    "category": "security",
+    "name": "Random Hex Generator",
+    "shortDesc": "Generate random hexadecimal keys, salts, and byte strings with uppercase, delimiter, and 0x prefix options."
+  },
+  {
+    "slug": "random-string",
+    "category": "security",
+    "name": "Random String Generator",
+    "shortDesc": "Generate unbiased random strings from alphanumeric, Base58, Base32, URL-safe, or custom character sets."
+  },
+  {
+    "slug": "rsa-key-generator",
+    "category": "security",
+    "name": "RSA Key Generator",
+    "shortDesc": "Generate 2048-bit or 4096-bit RSA-OAEP and RSA-PSS key pairs exported as PEM, JWK, and OpenSSH keys."
+  },
+  {
+    "slug": "secret-generator",
+    "category": "security",
+    "name": "API & Env Secret Generator",
+    "shortDesc": "Generate API keys, JWT signing secrets, webhook secrets, AES-256 keys, and ready-to-use .env credential bundles."
+  },
+  {
+    "slug": "ssh-key-generator",
+    "category": "security",
+    "name": "SSH Key Generator",
+    "shortDesc": "Generate OpenSSH Ed25519, RSA, and ECDSA public/private keys with SHA-256 and MD5 fingerprints offline."
+  },
+  {
+    "slug": "text-redactor",
+    "category": "security",
+    "name": "PII & Secret Text Redactor",
+    "shortDesc": "Automatically mask emails, phones, SSNs, Luhn-checked cards, IPv4s, API keys, and ReDoS-safe custom regexes."
+  },
+  {
+    "slug": "totp-generator",
+    "category": "security",
+    "name": "TOTP 2FA Generator",
+    "shortDesc": "Compute RFC 6238 SHA-1/256/512 TOTP codes with live countdown, otpauth:// QR code, and token verification."
+  },
+  {
+    "slug": "instagram-post-image",
+    "category": "social",
+    "name": "Instagram Post Image Maker",
+    "shortDesc": "Design crisp 1080×1080 square Instagram feed graphics with gradients, image overlays, safe margins, and PNG, JPG, or WebP export."
+  },
+  {
+    "slug": "instagram-story-image",
+    "category": "social",
+    "name": "Instagram Story Image Maker",
+    "shortDesc": "Create vertical 1080×1920 Instagram Stories and Reels covers with UI safe-zone guides, custom typography, and local export."
+  },
+  {
+    "slug": "linkedin-banner-image",
+    "category": "social",
+    "name": "LinkedIn Banner Image Maker",
+    "shortDesc": "Build 1584×396 LinkedIn profile cover banners with avatar-overlap safe guides, gradients, and instant high-res download."
+  },
+  {
+    "slug": "linkedin-post-image",
+    "category": "social",
+    "name": "LinkedIn Post Image Maker",
+    "shortDesc": "Compose 1200×627 LinkedIn feed cards with headlines, subheads, badge pills, and local image overlays."
+  },
+  {
+    "slug": "og-image-maker",
+    "category": "social",
+    "name": "OG Image Maker",
+    "shortDesc": "Design 1200×630 Open Graph link preview images and generate ready-to-paste HTML og: and twitter: meta tags."
+  },
+  {
+    "slug": "profile-picture-maker",
+    "category": "social",
+    "name": "Profile Picture Maker",
+    "shortDesc": "Frame circular 800×800 social avatars with customizable border rings, zoom and pan controls, and transparent PNG or JPG export."
+  },
+  {
+    "slug": "social-image-maker",
+    "category": "social",
+    "name": "Social Image Maker",
+    "shortDesc": "Switch between social platform canvas presets or custom dimensions to craft shareable graphics with live safe-area previews."
+  },
+  {
+    "slug": "social-image-resizer",
+    "category": "social",
+    "name": "Social Image Resizer",
+    "shortDesc": "Resize one image across multiple social media aspect ratios using cover, contain, or fill modes and export a ZIP bundle locally."
+  },
+  {
+    "slug": "x-header-image",
+    "category": "social",
+    "name": "X Header Image Maker",
+    "shortDesc": "Create 1500×500 X profile header banners with avatar-safe placement guides, gradient backdrops, and local download."
+  },
+  {
+    "slug": "x-post-image",
+    "category": "social",
+    "name": "X Post Image Maker",
+    "shortDesc": "Generate 1200×675 16:9 X timeline images with bold typography, badges, image scrims, and PNG, JPG, or WebP export."
+  },
+  {
+    "slug": "youtube-banner-image",
+    "category": "social",
+    "name": "YouTube Banner Image Maker",
+    "shortDesc": "Design 2560×1440 YouTube channel art with toggleable TV, Desktop, Tablet, and Mobile safe-zone guides."
+  },
+  {
+    "slug": "youtube-thumbnail-image",
+    "category": "social",
+    "name": "YouTube Thumbnail Maker",
+    "shortDesc": "Craft high-contrast 1280×720 YouTube video thumbnails with timestamp safe-zone guides, badges, and instant image export."
+  },
+  {
+    "slug": "caption-formatter",
+    "category": "social",
+    "name": "Social Caption Formatter",
+    "shortDesc": "Format social captions with Unicode bold or italic highlights, clean bullet styles, CTA blocks, and spacing preservation."
+  },
+  {
+    "slug": "hashtag-formatter",
+    "category": "social",
+    "name": "Hashtag Formatter",
+    "shortDesc": "Clean, deduplicate, sort, and convert hashtag lists between lowercase, camelCase, and PascalCase with platform count hints."
+  },
+  {
+    "slug": "line-break-formatter",
+    "category": "social",
+    "name": "Line Break Formatter",
+    "shortDesc": "Convert blank lines into invisible spacer characters so Instagram and LinkedIn keep your exact paragraph spacing."
+  },
+  {
+    "slug": "social-character-counter",
+    "category": "social",
+    "name": "Social Character Counter",
+    "shortDesc": "Check text length live against X, Instagram, LinkedIn, TikTok, YouTube, and Threads limits with weighted URL counting."
+  },
+  {
+    "slug": "thread-splitter",
+    "category": "social",
+    "name": "Thread Splitter",
+    "shortDesc": "Split long posts into numbered X or Threads posts at smart word boundaries with 1/N, (1), or 1. markers and one-click copy."
+  },
+  {
+    "slug": "camel-case",
+    "category": "text",
+    "name": "camelCase Converter",
+    "shortDesc": "Convert phrases, snake_case, or PascalCase strings into clean camelCase identifiers."
+  },
+  {
+    "slug": "case-converter",
+    "category": "text",
+    "name": "Case Converter",
+    "shortDesc": "Switch any text between camelCase, snake_case, Title Case, UPPERCASE, and more in one workspace."
+  },
+  {
+    "slug": "constant-case",
+    "category": "text",
+    "name": "CONSTANT_CASE Converter",
+    "shortDesc": "Format variable names and phrases into uppercase CONSTANT_CASE tokens for configs and constants."
+  },
+  {
+    "slug": "dot-case",
+    "category": "text",
+    "name": "dot.case Converter",
+    "shortDesc": "Transform words and identifiers into lowercase dot.case keys for config paths and namespaces."
+  },
+  {
+    "slug": "kebab-case",
+    "category": "text",
+    "name": "kebab-case Converter",
+    "shortDesc": "Convert headings and variable names into lowercase hyphen-separated kebab-case strings."
+  },
+  {
+    "slug": "lowercase",
+    "category": "text",
+    "name": "Lowercase Converter",
+    "shortDesc": "Convert every character in your text or document to lowercase locally in one click."
+  },
+  {
+    "slug": "pascal-case",
+    "category": "text",
+    "name": "PascalCase Converter",
+    "shortDesc": "Turn words, kebab-case, or snake_case into PascalCase class and component names."
+  },
+  {
+    "slug": "path-case",
+    "category": "text",
+    "name": "path/case Converter",
+    "shortDesc": "Convert phrases and identifiers into lowercase forward-slash path/case segments."
+  },
+  {
+    "slug": "sentence-case",
+    "category": "text",
+    "name": "Sentence case Converter",
+    "shortDesc": "Capitalize the first letter of each sentence while keeping the remaining prose lowercase."
+  },
+  {
+    "slug": "slug-generator",
+    "category": "text",
+    "name": "URL Slug Generator",
+    "shortDesc": "Generate clean, SEO-friendly URL slugs with diacritic folding, custom separators, and length limits."
+  },
+  {
+    "slug": "snake-case",
+    "category": "text",
+    "name": "snake_case Converter",
+    "shortDesc": "Split camelCase, spaces, or hyphens into clean lowercase snake_case identifiers."
+  },
+  {
+    "slug": "title-case",
+    "category": "text",
+    "name": "Title Case Converter",
+    "shortDesc": "Capitalize headings using editorial Title Case rules while keeping minor connecting words lowercase."
+  },
+  {
+    "slug": "uppercase",
+    "category": "text",
+    "name": "UPPERCASE Converter",
+    "shortDesc": "Transform all letters in your text or uploaded file into uppercase characters instantly."
+  },
+  {
+    "slug": "bold-text-generator",
+    "category": "text",
+    "name": "Bold Text Generator",
+    "shortDesc": "Style copyable Unicode bold serif, bold sans, and bold italic text for bios and posts."
+  },
+  {
+    "slug": "bubble-text",
+    "category": "text",
+    "name": "Bubble Text Generator",
+    "shortDesc": "Wrap letters and numbers into outlined ⓑⓤⓑⓑⓛⓔ or filled 🅑🅤🅑🅑🅛🅔 Unicode glyphs."
+  },
+  {
+    "slug": "cursive-text-generator",
+    "category": "text",
+    "name": "Cursive Text Generator",
+    "shortDesc": "Convert plain text into flowing Unicode mathematical script and bold calligraphy letters."
+  },
+  {
+    "slug": "fancy-text-generator",
+    "category": "text",
+    "name": "Fancy Text Generator",
+    "shortDesc": "Preview and copy 20 Unicode text styles including script, gothic fraktur, double-struck, and monospace."
+  },
+  {
+    "slug": "fancy-to-plain-text",
+    "category": "text",
+    "name": "Fancy to Plain Text",
+    "shortDesc": "Normalize styled mathematical, enclosed, fullwidth, and combining-mark Unicode back into plain ASCII text."
+  },
+  {
+    "slug": "italic-text-generator",
+    "category": "text",
+    "name": "Italic Text Generator",
+    "shortDesc": "Generate copy-paste Unicode italic serif and sans-serif text that works anywhere plain text is supported."
+  },
+  {
+    "slug": "small-caps-text",
+    "category": "text",
+    "name": "Small Caps Text Generator",
+    "shortDesc": "Transform regular text into crisp Unicode ꜱᴍᴀʟʟ ᴄᴀᴘꜱ typography for headings and captions."
+  },
+  {
+    "slug": "strikethrough-text",
+    "category": "text",
+    "name": "Strikethrough Text Generator",
+    "shortDesc": "Add Unicode combining strikethrough, slash, or tilde overlays across characters for plain-text fields."
+  },
+  {
+    "slug": "upside-down-text",
+    "category": "text",
+    "name": "Upside Down Text Generator",
+    "shortDesc": "Flip letters, numbers, and punctuation upside down with reversed or in-place character order."
+  },
+  {
+    "slug": "character-counter",
+    "category": "text",
+    "name": "Character Counter",
+    "shortDesc": "Count Unicode graphemes, characters without spaces, UTF-8 bytes, and character types in real time."
+  },
+  {
+    "slug": "word-counter",
+    "category": "text",
+    "name": "Word Counter",
+    "shortDesc": "Count words, unique vocabulary, average word length, and longest words offline."
+  },
+  {
+    "slug": "sentence-counter",
+    "category": "text",
+    "name": "Sentence Counter",
+    "shortDesc": "Count sentences via locale-aware segmentation and inspect shortest, longest, and average lengths."
+  },
+  {
+    "slug": "paragraph-counter",
+    "category": "text",
+    "name": "Paragraph Counter",
+    "shortDesc": "Count paragraphs and inspect average words, sentences, and characters per block."
+  },
+  {
+    "slug": "line-counter",
+    "category": "text",
+    "name": "Line Counter",
+    "shortDesc": "Count total, non-empty, and blank lines along with max line length and LF/CRLF detection."
+  },
+  {
+    "slug": "reading-time",
+    "category": "text",
+    "name": "Reading Time Calculator",
+    "shortDesc": "Estimate silent reading and live speaking duration with customizable WPM speed presets."
+  },
+  {
+    "slug": "text-analyzer",
+    "category": "text",
+    "name": "Text Analyzer",
+    "shortDesc": "Run a full local text audit with readability scores, lexical diversity, and frequency tables."
+  },
+  {
+    "slug": "duplicate-word-finder",
+    "category": "text",
+    "name": "Duplicate Word Finder",
+    "shortDesc": "Spot repeated words with occurrence counts, percentages, stop-word filtering, and CSV export."
+  },
+  {
+    "slug": "repeated-phrase-finder",
+    "category": "text",
+    "name": "Repeated Phrase Finder",
+    "shortDesc": "Discover recurring 2-to-8-word n-gram phrases across drafts with frequency tables and CSV export."
+  },
+  {
+    "slug": "whitespace-visualizer",
+    "category": "text",
+    "name": "Whitespace Visualizer",
+    "shortDesc": "Reveal hidden spaces (·), tabs (→), line breaks (↵), non-breaking spaces, and zero-width chars."
+  },
+  {
+    "slug": "extract-emails",
+    "category": "text",
+    "name": "Extract Emails",
+    "shortDesc": "Pull all email addresses out of raw text with deduplication, sorting, and TXT or CSV export."
+  },
+  {
+    "slug": "extract-hashtags",
+    "category": "text",
+    "name": "Extract Hashtags",
+    "shortDesc": "Extract Unicode #hashtags from captions, notes, or transcripts with instant deduplication."
+  },
+  {
+    "slug": "extract-mentions",
+    "category": "text",
+    "name": "Extract Mentions",
+    "shortDesc": "Find @username handles and social mentions while cleanly ignoring email addresses."
+  },
+  {
+    "slug": "extract-numbers",
+    "category": "text",
+    "name": "Extract Numbers",
+    "shortDesc": "Extract integers and decimals from text with automatic sum, min, max, and average totals."
+  },
+  {
+    "slug": "extract-phone-numbers",
+    "category": "text",
+    "name": "Extract Phone Numbers",
+    "shortDesc": "Detect international and local phone numbers in messy text with deduplication and CSV export."
+  },
+  {
+    "slug": "extract-urls",
+    "category": "text",
+    "name": "Extract URLs",
+    "shortDesc": "Extract HTTP, HTTPS, and www web links cleanly without trailing sentence punctuation."
+  },
+  {
+    "slug": "find-replace",
+    "category": "text",
+    "name": "Find & Replace",
+    "shortDesc": "Search and replace plain text or guarded regular expressions across multiline text locally."
+  },
+  {
+    "slug": "line-numbers",
+    "category": "text",
+    "name": "Add Line Numbers",
+    "shortDesc": "Prefix lines with customizable starting numbers, separators, and zero padding."
+  },
+  {
+    "slug": "lorem-ipsum",
+    "category": "text",
+    "name": "Lorem Ipsum Generator",
+    "shortDesc": "Generate placeholder paragraphs, sentences, or words offline in your browser."
+  },
+  {
+    "slug": "remove-duplicate-lines",
+    "category": "text",
+    "name": "Remove Duplicate Lines",
+    "shortDesc": "Deduplicate repeated lines while preserving original order and case options."
+  },
+  {
+    "slug": "remove-empty-lines",
+    "category": "text",
+    "name": "Remove Empty Lines",
+    "shortDesc": "Strip blank and whitespace-only lines cleanly from pasted text or logs."
+  },
+  {
+    "slug": "remove-extra-spaces",
+    "category": "text",
+    "name": "Remove Extra Spaces",
+    "shortDesc": "Collapse repeated spaces and tabs, trim line edges, and tidy blank lines."
+  },
+  {
+    "slug": "reverse-lines",
+    "category": "text",
+    "name": "Reverse Lines",
+    "shortDesc": "Flip the line order of any text block or list from bottom to top."
+  },
+  {
+    "slug": "shuffle-lines",
+    "category": "text",
+    "name": "Shuffle Lines",
+    "shortDesc": "Randomize line order using an unbiased Fisher-Yates shuffle."
+  },
+  {
+    "slug": "smart-quotes",
+    "category": "text",
+    "name": "Smart Quotes Converter",
+    "shortDesc": "Convert between straight ASCII quotes and typographic curly quotes and dashes."
+  },
+  {
+    "slug": "sort-lines",
+    "category": "text",
+    "name": "Sort Lines",
+    "shortDesc": "Sort lines alphabetically, naturally, numerically, or by character length."
+  },
+  {
+    "slug": "strip-html-tags",
+    "category": "text",
+    "name": "Strip HTML Tags",
+    "shortDesc": "Extract clean plain text from HTML markup while removing script and style blocks."
+  },
+  {
+    "slug": "text-cleaner",
+    "category": "text",
+    "name": "Text Cleaner",
+    "shortDesc": "Normalize line endings, remove zero-width characters, and clean messy spacing."
+  },
+  {
+    "slug": "text-diff",
+    "category": "text",
+    "name": "Text Diff",
+    "shortDesc": "Compare two text blocks side-by-side with line, word, or character diffs and patch export."
+  },
+  {
+    "slug": "trim-whitespace",
+    "category": "text",
+    "name": "Trim Whitespace",
+    "shortDesc": "Remove leading, trailing, or outer whitespace across every line."
+  },
+  {
+    "slug": "html-to-markdown",
+    "category": "text",
+    "name": "HTML to Markdown",
+    "shortDesc": "Convert sanitized HTML markup into clean ATX or Setext Markdown."
+  },
+  {
+    "slug": "latex-editor",
+    "category": "text",
+    "name": "LaTeX Editor",
+    "shortDesc": "Write and compile LaTeX projects to PDF 100% locally with BusyTeX WebAssembly."
+  },
+  {
+    "slug": "markdown-diff",
+    "category": "text",
+    "name": "Markdown Diff",
+    "shortDesc": "Compare two Markdown documents with source diffs and sanitized HTML previews."
+  },
+  {
+    "slug": "markdown-editor",
+    "category": "text",
+    "name": "Markdown Editor",
+    "shortDesc": "Edit GFM Markdown with KaTeX math and a DOMPurify-sanitized live preview."
+  },
+  {
+    "slug": "markdown-formatter",
+    "category": "text",
+    "name": "Markdown Formatter",
+    "shortDesc": "Standardize heading spacing, list bullets, and fenced code blocks in Markdown."
+  },
+  {
+    "slug": "markdown-link-extractor",
+    "category": "text",
+    "name": "Markdown Link Extractor",
+    "shortDesc": "Extract inline links, images, autolinks, and reference URLs from Markdown."
+  },
+  {
+    "slug": "markdown-preview",
+    "category": "text",
+    "name": "Markdown Preview",
+    "shortDesc": "Preview Markdown and KaTeX equations safely with strict DOMPurify sanitization."
+  },
+  {
+    "slug": "markdown-to-html",
+    "category": "text",
+    "name": "Markdown to HTML",
+    "shortDesc": "Compile GitHub-flavored Markdown into clean, XSS-sanitized HTML."
+  },
+  {
+    "slug": "markdown-toc",
+    "category": "text",
+    "name": "Markdown TOC Generator",
+    "shortDesc": "Generate nested table of contents links with deduplicated heading anchors."
+  },
+  {
+    "slug": "area-converter",
+    "category": "utilities",
+    "name": "Area Converter",
+    "shortDesc": "Convert square meters, square feet, acres, hectares, and square kilometers with instant side-by-side comparison."
+  },
+  {
+    "slug": "bytes-converter",
+    "category": "utilities",
+    "name": "Bytes & Storage Converter",
+    "shortDesc": "Convert bits and bytes across both SI decimal (KB, MB, GB, TB) and IEC binary (KiB, MiB, GiB, TiB) units."
+  },
+  {
+    "slug": "dpi-calculator",
+    "category": "utilities",
+    "name": "DPI & PPI Calculator",
+    "shortDesc": "Calculate screen PPI/DPI, dot pitch, megapixels, aspect ratio, diagonal pixels, and print dimensions."
+  },
+  {
+    "slug": "length-converter",
+    "category": "utilities",
+    "name": "Length Converter",
+    "shortDesc": "Convert metric, imperial, nautical, and astronomical length units with high-precision comparison cards."
+  },
+  {
+    "slug": "number-base-converter",
+    "category": "utilities",
+    "name": "Number Base Converter",
+    "shortDesc": "Convert integers and fractions across any base from 2 to 36 with BigInt precision for arbitrarily large values."
+  },
+  {
+    "slug": "resolution-calculator",
+    "category": "utilities",
+    "name": "Resolution Calculator",
+    "shortDesc": "Analyze pixel dimensions for megapixel count, simplified aspect ratio, diagonal pixels, scaling, and print size."
+  },
+  {
+    "slug": "speed-converter",
+    "category": "utilities",
+    "name": "Speed Converter",
+    "shortDesc": "Convert m/s, km/h, mph, knots, feet per second, Mach, and speed of light locally in real time."
+  },
+  {
+    "slug": "temperature-converter",
+    "category": "utilities",
+    "name": "Temperature Converter",
+    "shortDesc": "Convert Celsius, Fahrenheit, Kelvin, Rankine, and Réaumur with absolute-zero checks and exact formulas."
+  },
+  {
+    "slug": "unit-converter",
+    "category": "utilities",
+    "name": "Precision Unit Converter",
+    "shortDesc": "All-in-one offline converter for length, weight, temperature, area, volume, speed, and binary/SI bytes."
+  },
+  {
+    "slug": "volume-converter",
+    "category": "utilities",
+    "name": "Volume Converter",
+    "shortDesc": "Convert liters, milliliters, cubic meters, US/Imperial gallons, cups, pints, and fluid ounces accurately."
+  },
+  {
+    "slug": "weight-converter",
+    "category": "utilities",
+    "name": "Weight & Mass Converter",
+    "shortDesc": "Convert kilograms, grams, pounds, ounces, stones, carats, and metric or imperial tons instantly."
+  },
+  {
+    "slug": "aspect-ratio",
+    "category": "utilities",
+    "name": "Aspect Ratio Calculator",
+    "shortDesc": "Simplify image or screen aspect ratios, detect standard formats, and scale locked width or height dimensions."
+  },
+  {
+    "slug": "average-calculator",
+    "category": "utilities",
+    "name": "Average Calculator",
+    "shortDesc": "Compute arithmetic mean, median, mode, geometric and harmonic means, range, and standard deviation from any list."
+  },
+  {
+    "slug": "bmi-calculator",
+    "category": "utilities",
+    "name": "BMI Calculator",
+    "shortDesc": "Calculate Body Mass Index, WHO classification, healthy weight range, BMI Prime, and Ponderal Index in metric or imperial."
+  },
+  {
+    "slug": "calorie-calculator",
+    "category": "utilities",
+    "name": "Calorie & TDEE Calculator",
+    "shortDesc": "Estimate BMR and daily calorie needs using Mifflin-St Jeor with weight loss, maintenance, gain targets, and macros."
+  },
+  {
+    "slug": "exponent-calculator",
+    "category": "utilities",
+    "name": "Exponent Calculator",
+    "shortDesc": "Raise any base to positive, negative, or fractional powers with scientific notation, reciprocal, and power tables."
+  },
+  {
+    "slug": "factorial-calculator",
+    "category": "utilities",
+    "name": "Factorial Calculator",
+    "shortDesc": "Compute exact arbitrary-precision BigInt factorials from 0! to 1000! with digit count, trailing zeros, and double factorial."
+  },
+  {
+    "slug": "fraction-calculator",
+    "category": "utilities",
+    "name": "Fraction Calculator",
+    "shortDesc": "Add, subtract, multiply, and divide fractions or mixed numbers with BigInt exactness, reduced form, and step breakdowns."
+  },
+  {
+    "slug": "gcd-lcm",
+    "category": "utilities",
+    "name": "GCD & LCM Calculator",
+    "shortDesc": "Find the Greatest Common Divisor and Least Common Multiple for multiple integers with Euclidean steps and prime factors."
+  },
+  {
+    "slug": "logarithm-calculator",
+    "category": "utilities",
+    "name": "Logarithm Calculator",
+    "shortDesc": "Evaluate base-b logarithms, natural log (ln), log10, log2, and antilogarithms locally using change-of-base precision."
+  },
+  {
+    "slug": "modulo-calculator",
+    "category": "utilities",
+    "name": "Modulo Calculator",
+    "shortDesc": "Calculate truncated remainder, non-negative Euclidean modulo, quotient, divisibility, and modular inverse for integers."
+  },
+  {
+    "slug": "number-to-words",
+    "category": "utilities",
+    "name": "Number to Words Converter",
+    "shortDesc": "Spell out integers, decimals, negative numbers, and large international-scale values in English cardinal and ordinal words."
+  },
+  {
+    "slug": "pace-calculator",
+    "category": "utilities",
+    "name": "Running Pace Calculator",
+    "shortDesc": "Calculate running pace, total time, or distance across km and miles with speed and race split projections up to marathon."
+  },
+  {
+    "slug": "percentage-calculator",
+    "category": "utilities",
+    "name": "Percentage Calculator",
+    "shortDesc": "Solve X% of Y, what percentage X is of Y, and find the original whole from a percentage with add/subtract totals."
+  },
+  {
+    "slug": "percentage-change",
+    "category": "utilities",
+    "name": "Percentage Change Calculator",
+    "shortDesc": "Measure percentage increase or decrease, absolute delta, multiplier factor, and symmetric percentage difference."
+  },
+  {
+    "slug": "prime-checker",
+    "category": "utilities",
+    "name": "Prime Number Checker",
+    "shortDesc": "Test primality with deterministic BigInt checks, extract prime factorization, divisor counts, and previous or next primes."
+  },
+  {
+    "slug": "proportion-calculator",
+    "category": "utilities",
+    "name": "Proportion Solver",
+    "shortDesc": "Solve A/B = C/D ratios for any missing variable using exact cross-multiplication and step-by-step arithmetic."
+  },
+  {
+    "slug": "quadratic-solver",
+    "category": "utilities",
+    "name": "Quadratic Equation Solver",
+    "shortDesc": "Solve ax² + bx + c = 0 for real or complex conjugate roots, discriminant, vertex coordinates, and y-intercept."
+  },
+  {
+    "slug": "ratio-calculator",
+    "category": "utilities",
+    "name": "Ratio Calculator",
+    "shortDesc": "Simplify A:B ratios, generate scaled equivalent ratios, compute percentage shares, and split totals proportionally."
+  },
+  {
+    "slug": "roman-numerals",
+    "category": "utilities",
+    "name": "Roman Numerals Converter",
+    "shortDesc": "Convert bidirectionally between Arabic integers and canonical Roman numerals including extended thousands notation."
+  },
+  {
+    "slug": "scientific-calculator",
+    "category": "utilities",
+    "name": "Scientific Calculator",
+    "shortDesc": "Evaluate mathematical expressions locally using a safe recursive-descent parser with DEG/RAD trig, logs, powers, and constants."
+  },
+  {
+    "slug": "scientific-calculator-pro",
+    "category": "utilities",
+    "name": "Scientific Calculator Pro",
+    "shortDesc": "Full programmable scientific keypad with history tape, Ans recall, memory registers (MR/MC/M+/M-), hyperbolic trig, and nCr/nPr."
+  },
+  {
+    "slug": "weighted-average",
+    "category": "utilities",
+    "name": "Weighted Average Calculator",
+    "shortDesc": "Compute weighted means across custom labeled rows or bulk text with per-item weight percentages and contributions."
+  },
+  {
+    "slug": "amount-in-words",
+    "category": "utilities",
+    "name": "Amount in Words",
+    "shortDesc": "Spell out currency amounts in words for USD, EUR, GBP, INR (lakh/crore & paise), and JPY locally."
+  },
+  {
+    "slug": "cagr-calculator",
+    "category": "utilities",
+    "name": "CAGR Calculator",
+    "shortDesc": "Compute Compound Annual Growth Rate, total return percentage, doubling time, and yearly growth projections."
+  },
+  {
+    "slug": "compound-interest",
+    "category": "utilities",
+    "name": "Compound Interest Calculator",
+    "shortDesc": "Calculate compound growth with custom compounding frequencies, monthly deposits, and exportable schedules."
+  },
+  {
+    "slug": "discount-calculator",
+    "category": "utilities",
+    "name": "Discount Calculator",
+    "shortDesc": "Calculate sale prices, stacked coupon discounts, total savings, and optional sales tax instantly."
+  },
+  {
+    "slug": "electricity-cost-calculator",
+    "category": "utilities",
+    "name": "Electricity Cost Calculator",
+    "shortDesc": "Estimate daily, monthly, and annual kWh usage and electricity cost from appliance wattage and tariff rate."
+  },
+  {
+    "slug": "emi-calculator",
+    "category": "utilities",
+    "name": "EMI Calculator",
+    "shortDesc": "Calculate monthly loan EMIs, total interest, prepayment savings, and full amortization schedules with CSV export."
+  },
+  {
+    "slug": "fuel-cost-calculator",
+    "category": "utilities",
+    "name": "Fuel Cost Calculator",
+    "shortDesc": "Estimate trip fuel volume and cost across km/miles, MPG or L/100km efficiency, and local fuel prices."
+  },
+  {
+    "slug": "inflation-calculator",
+    "category": "utilities",
+    "name": "Inflation Calculator",
+    "shortDesc": "Project future cost equivalents and purchasing power erosion over time with a year-by-year table."
+  },
+  {
+    "slug": "loan-calculator",
+    "category": "utilities",
+    "name": "Loan Calculator",
+    "shortDesc": "Compute monthly, biweekly, or weekly loan payments, APR interest totals, and exportable amortization tables."
+  },
+  {
+    "slug": "mortgage-calculator",
+    "category": "utilities",
+    "name": "Mortgage Calculator",
+    "shortDesc": "Estimate monthly PITI mortgage payments including property tax, insurance, PMI, HOA, and full amortization."
+  },
+  {
+    "slug": "rule-of-72",
+    "category": "utilities",
+    "name": "Rule of 72 Calculator",
+    "shortDesc": "Estimate investment doubling and tripling times using the Rule of 72 alongside exact logarithmic formulas."
+  },
+  {
+    "slug": "savings-goal",
+    "category": "utilities",
+    "name": "Savings Goal Calculator",
+    "shortDesc": "Find the monthly or weekly deposit needed to reach a savings target with interactive progress schedules."
+  },
+  {
+    "slug": "simple-interest",
+    "category": "utilities",
+    "name": "Simple Interest Calculator",
+    "shortDesc": "Compute simple interest accrual, daily and monthly interest rates, and total maturity value."
+  },
+  {
+    "slug": "sip-calculator",
+    "category": "utilities",
+    "name": "SIP Calculator",
+    "shortDesc": "Project Systematic Investment Plan wealth growth with optional annual step-up and exportable schedules."
+  },
+  {
+    "slug": "split-bill",
+    "category": "utilities",
+    "name": "Split Bill Calculator",
+    "shortDesc": "Divide shared restaurant or group bills evenly with tax, tip, extra fees, and clean rounding options."
+  },
+  {
+    "slug": "tip-calculator",
+    "category": "utilities",
+    "name": "Tip Calculator",
+    "shortDesc": "Calculate restaurant tips, pre-tax or post-tax gratuity, and per-person split amounts with quick presets."
+  },
+  {
+    "slug": "unit-price",
+    "category": "utilities",
+    "name": "Unit Price Comparator",
+    "shortDesc": "Compare multiple package sizes and units (g, kg, oz, lb, mL, L, gal, items) to spot the best value."
+  },
+  {
+    "slug": "vat-calculator",
+    "category": "utilities",
+    "name": "VAT & GST Calculator",
+    "shortDesc": "Add VAT/GST to net prices or extract tax from gross totals with common global tax rate presets."
+  },
+  {
+    "slug": "add-days",
+    "category": "utilities",
+    "name": "Add or Subtract Days",
+    "shortDesc": "Add or subtract years, months, weeks, and days from any calendar date with ISO week and weekday details."
+  },
+  {
+    "slug": "age-calculator",
+    "category": "utilities",
+    "name": "Age Calculator",
+    "shortDesc": "Calculate exact chronological age in years, months, days, total weeks, hours, and countdown to next birthday."
+  },
+  {
+    "slug": "barcode-generator",
+    "category": "utilities",
+    "name": "Barcode Generator",
+    "shortDesc": "Generate crisp CODE128, CODE39, ITF, and MSI barcodes locally with instant SVG and PNG export."
+  },
+  {
+    "slug": "countdown-timer",
+    "category": "utilities",
+    "name": "Countdown Timer",
+    "shortDesc": "Track a live countdown to any future date and time with days, hours, minutes, seconds, and completion alert."
+  },
+  {
+    "slug": "date-difference",
+    "category": "utilities",
+    "name": "Date Difference Calculator",
+    "shortDesc": "Measure the exact span between two dates in years, months, days, weeks, weekdays, and weekend days."
+  },
+  {
+    "slug": "dice-roller",
+    "category": "utilities",
+    "name": "Dice Roller",
+    "shortDesc": "Roll standard tabletop dice or custom NdS+M expressions using cryptographic browser randomness."
+  },
+  {
+    "slug": "duration-calculator",
+    "category": "utilities",
+    "name": "Duration Calculator",
+    "shortDesc": "Compute elapsed duration between two timestamps across weeks, days, hours, minutes, and seconds."
+  },
+  {
+    "slug": "ean-barcode",
+    "category": "utilities",
+    "name": "EAN-13 & EAN-8 Barcode",
+    "shortDesc": "Create retail EAN-13 and EAN-8 barcodes with automatic check digit calculation and SVG/PNG download."
+  },
+  {
+    "slug": "iso-8601-formatter",
+    "category": "utilities",
+    "name": "ISO-8601 Formatter",
+    "shortDesc": "Format any timestamp into UTC, local offset, compact basic, week-date, ordinal, and RFC-2822 strings."
+  },
+  {
+    "slug": "pomodoro-timer",
+    "category": "utilities",
+    "name": "Pomodoro Timer",
+    "shortDesc": "Stay focused with customizable work, short-break, and long-break intervals plus optional Web Audio chime."
+  },
+  {
+    "slug": "qr-generator",
+    "category": "utilities",
+    "name": "QR Code Generator",
+    "shortDesc": "Generate customizable QR codes for URLs or text with error correction controls and SVG/PNG export."
+  },
+  {
+    "slug": "qr-scanner",
+    "category": "utilities",
+    "name": "QR Code Scanner",
+    "shortDesc": "Decode QR codes locally from uploaded images or live webcam video with zero external uploads."
+  },
+  {
+    "slug": "random-color",
+    "category": "utilities",
+    "name": "Random Color Generator",
+    "shortDesc": "Generate cryptographically random colors and palettes with HEX, RGB, HSL values and contrast hints."
+  },
+  {
+    "slug": "random-name",
+    "category": "utilities",
+    "name": "Random Name Generator",
+    "shortDesc": "Generate realistic full names, first names, and social handles locally using Web Crypto randomness."
+  },
+  {
+    "slug": "random-number",
+    "category": "utilities",
+    "name": "Random Number Generator",
+    "shortDesc": "Generate unbiased integers or decimals with custom bounds, uniqueness, and sorting via crypto.getRandomValues."
+  },
+  {
+    "slug": "random-picker",
+    "category": "utilities",
+    "name": "Random Picker & Shuffler",
+    "shortDesc": "Fairly pick one or more winners or shuffle any custom list using cryptographically uniform sampling."
+  },
+  {
+    "slug": "relative-time",
+    "category": "utilities",
+    "name": "Relative Time Formatter",
+    "shortDesc": "Format timestamps into localized relative time phrases (long, short, narrow) using Intl.RelativeTimeFormat."
+  },
+  {
+    "slug": "stopwatch",
+    "category": "utilities",
+    "name": "Stopwatch & Lap Timer",
+    "shortDesc": "High-precision browser stopwatch with split times, lap deltas, and CSV/JSON export."
+  },
+  {
+    "slug": "time-calculator",
+    "category": "utilities",
+    "name": "Time Calculator",
+    "shortDesc": "Add and subtract multiple HH:MM:SS or HH:MM durations with total hours and decimal hour output."
+  },
+  {
+    "slug": "timer",
+    "category": "utilities",
+    "name": "Timer",
+    "shortDesc": "Simple countdown timer with quick presets, pause/resume controls, and optional Web Audio chime."
+  },
+  {
+    "slug": "timezone-converter",
+    "category": "utilities",
+    "name": "Time Zone Converter",
+    "shortDesc": "Convert dates and times across IANA time zones with DST-aware offsets and hour-difference display."
+  },
+  {
+    "slug": "unix-timestamp",
+    "category": "utilities",
+    "name": "Unix Timestamp Converter",
+    "shortDesc": "Convert Unix epoch seconds, milliseconds, microseconds, and nanoseconds to UTC and local dates."
+  },
+  {
+    "slug": "upc-barcode",
+    "category": "utilities",
+    "name": "UPC-A Barcode Generator",
+    "shortDesc": "Generate North American 12-digit UPC-A barcodes with automatic check digit calculation and SVG/PNG export."
+  },
+  {
+    "slug": "vcard-qr",
+    "category": "utilities",
+    "name": "vCard Contact QR",
+    "shortDesc": "Encode contact details into a scannable vCard 3.0 QR code with SVG and PNG downloads."
+  },
+  {
+    "slug": "week-number",
+    "category": "utilities",
+    "name": "ISO Week Number Lookup",
+    "shortDesc": "Look up ISO-8601 week number, week-year, Monday–Sunday range, day of year, and quarter for any date."
+  },
+  {
+    "slug": "wifi-qr",
+    "category": "utilities",
+    "name": "Wi-Fi QR Generator",
+    "shortDesc": "Create instant scan-to-join Wi-Fi QR codes for WPA/WPA2, WEP, or open networks offline."
+  },
+  {
+    "slug": "working-days",
+    "category": "utilities",
+    "name": "Working Days Calculator",
+    "shortDesc": "Count business days between two dates with customizable weekend days and custom holiday exclusions."
+  },
+  {
+    "slug": "world-clock",
+    "category": "utilities",
+    "name": "World Clock",
+    "shortDesc": "Monitor live local times, dates, and UTC offsets across customizable global cities in real time."
+  },
+  {
+    "slug": "pdf-form-filler",
+    "category": "pdf",
+    "name": "PDF Form Filler",
+    "shortDesc": "Fill interactive PDF fields, check boxes and choose options. For scanned forms use PDF Editor."
+  },
+  {
+    "slug": "pdf-blackout",
+    "category": "pdf",
+    "name": "PDF Blackout",
+    "shortDesc": "Cover sensitive regions with black rectangles. Export rasterizes all pages. Verify every page before sharing."
+  },
+  {
+    "slug": "edit-pdf-text",
+    "category": "pdf",
+    "name": "Edit Existing PDF Text",
+    "shortDesc": "Click printed text to replace it, or add a note, highlight or signature. Replacing text flattens the edited page."
+  },
+  {
+    "slug": "text-editor",
+    "category": "text",
+    "name": "Text Editor",
+    "shortDesc": "Format text and export a document. Save before leaving this page."
+  },
+  {
+    "slug": "pdf-page-organizer",
+    "category": "pdf",
+    "name": "PDF Page Organizer",
+    "shortDesc": "Duplicate, move, rotate or delete pages"
+  },
+  {
+    "slug": "attendance-calculator",
+    "category": "utilities",
+    "name": "Attendance Calculator",
+    "shortDesc": "Check attendance and classes needed"
+  },
+  {
+    "slug": "cgpa-to-percentage",
+    "category": "utilities",
+    "name": "CGPA to Percentage",
+    "shortDesc": "Use your institution’s multiplier"
+  },
+  {
+    "slug": "weighted-gpa",
+    "category": "utilities",
+    "name": "Weighted GPA",
+    "shortDesc": "Calculate a credit-weighted average"
+  },
+  {
+    "slug": "marks-percentage",
+    "category": "utilities",
+    "name": "Marks Percentage",
+    "shortDesc": "Calculate your score as a percentage"
+  },
+  {
+    "slug": "final-grade-needed",
+    "category": "utilities",
+    "name": "Final Grade Needed",
+    "shortDesc": "Find the exam score for a target grade"
+  },
+  {
+    "slug": "study-planner",
+    "category": "utilities",
+    "name": "Study Planner",
+    "shortDesc": "Divide revision time across days"
+  },
+  {
+    "slug": "reading-planner",
+    "category": "utilities",
+    "name": "Reading Planner",
+    "shortDesc": "Plan daily pages and reading time"
+  },
+  {
+    "slug": "quick-notes",
+    "category": "utilities",
+    "name": "Quick Notes",
+    "shortDesc": "Save a note in this browser only"
+  },
+  {
+    "slug": "photo-size-target",
+    "category": "images",
+    "name": "Photo Size Target",
+    "shortDesc": "Fit a photo under a specific KB limit"
+  },
+  {
+    "slug": "heic-to-jpg",
+    "category": "images",
+    "name": "HEIC to JPG",
+    "shortDesc": "Decode a HEIC photo to JPEG"
+  },
+  {
+    "slug": "remove-pdf-watermark",
+    "category": "pdf",
+    "name": "Remove PDF Watermark",
+    "shortDesc": "Remove standard watermark annotations from your own PDFs. Embedded page artwork stays intact."
+  },
+  {
+    "slug": "remove-watermark-from-image",
+    "category": "images",
+    "name": "Remove Watermark from Image",
+    "shortDesc": "Blend a rectangular mark into a simple background on your own image"
+  },
+  {
+    "slug": "excel-to-csv",
+    "category": "data",
+    "name": "Excel to CSV",
+    "shortDesc": "Export a sheet as comma-separated values"
+  },
+  {
+    "slug": "excel-to-json",
+    "category": "data",
+    "name": "Excel to JSON",
+    "shortDesc": "Export rows as objects using the first row as keys"
+  },
+  {
+    "slug": "excel-to-markdown",
+    "category": "data",
+    "name": "Excel to Markdown",
+    "shortDesc": "Create a Markdown table for notes or a README"
+  },
+  {
+    "slug": "workbook-summary",
+    "category": "data",
+    "name": "Workbook Summary",
+    "shortDesc": "List sheet names, used ranges and visibility"
+  },
+  {
+    "slug": "merge-workbooks",
+    "category": "data",
+    "name": "Merge Workbooks",
+    "shortDesc": "Combine visible sheets into one XLSX, keeping displayed values only"
+  },
+  {
+    "slug": "split-workbook",
+    "category": "data",
+    "name": "Split Workbook",
+    "shortDesc": "Download each visible nonempty sheet as a CSV in one ZIP"
+  },
+  {
+    "slug": "csv-to-excel",
+    "category": "data",
+    "name": "CSV to Excel",
+    "shortDesc": "Put one or more CSV files into separate Excel sheets"
+  },
+  {
+    "slug": "json-to-excel",
+    "category": "data",
+    "name": "JSON to Excel",
+    "shortDesc": "Create an XLSX from an array of records"
+  },
+  {
+    "slug": "stack-csv-files",
+    "category": "data",
+    "name": "Stack CSV Files",
+    "shortDesc": "Append rows from CSV files with matching column headers"
+  },
+  {
+    "slug": "split-csv-file",
+    "category": "data",
+    "name": "Split CSV File",
+    "shortDesc": "Create smaller CSV files with a header on each part"
+  },
+  {
+    "slug": "word-to-text",
+    "category": "files",
+    "name": "Word to Text",
+    "shortDesc": "Extract plain text from a DOCX document"
+  },
+  {
+    "slug": "word-to-markdown",
+    "category": "files",
+    "name": "Word to Markdown",
+    "shortDesc": "Turn DOCX headings, lists and paragraphs into Markdown without images"
+  },
+  {
+    "slug": "batch-photo-size-target",
+    "category": "images",
+    "name": "Batch Photo Size Target",
+    "shortDesc": "Fit each photo under the same KB limit and download a ZIP"
+  },
+  {
+    "slug": "batch-watermark",
+    "category": "images",
+    "name": "Batch Watermark",
+    "shortDesc": "Stamp a credit in the bottom right corner of every photo"
+  },
+  {
+    "slug": "pdf-form-data",
+    "category": "pdf",
+    "name": "PDF Form Data",
+    "shortDesc": "Extract field names and current form values as JSON"
+  },
+  {
+    "slug": "pdf-page-groups",
+    "category": "pdf",
+    "name": "PDF Page Groups",
+    "shortDesc": "Split into files of a fixed page count inside a ZIP"
+  },
+  {
+    "slug": "pdf-print-copies",
+    "category": "pdf",
+    "name": "PDF Print Copies",
+    "shortDesc": "Repeat a document in collated order for printing"
+  },
+  {
+    "slug": "reading-ease",
+    "category": "text",
+    "name": "Reading Ease",
+    "shortDesc": "Estimate the Flesch reading ease and grade level of English prose"
+  },
+  {
+    "slug": "long-sentence-finder",
+    "category": "text",
+    "name": "Long Sentence Finder",
+    "shortDesc": "Show sentences above a word limit"
+  },
+  {
+    "slug": "sentence-splitter",
+    "category": "text",
+    "name": "Sentence Splitter",
+    "shortDesc": "Put one sentence per line for translation or editing"
+  },
+  {
+    "slug": "grapheme-trimmer",
+    "category": "text",
+    "name": "Grapheme Trimmer",
+    "shortDesc": "Shorten text without splitting emoji or combined characters"
+  },
+  {
+    "slug": "emoji-extractor",
+    "category": "text",
+    "name": "Emoji Extractor",
+    "shortDesc": "Collect unique emoji including skin tones and joined sequences"
+  },
+  {
+    "slug": "subtitle-to-transcript",
+    "category": "text",
+    "name": "Subtitle to Transcript",
+    "shortDesc": "Remove timestamps, cues and styling from SRT and WebVTT"
+  },
+  {
+    "slug": "list-comparison",
+    "category": "text",
+    "name": "List Comparison",
+    "shortDesc": "Find common items and differences between two lists"
+  },
+  {
+    "slug": "line-filter",
+    "category": "text",
+    "name": "Line Filter",
+    "shortDesc": "Keep or remove lines containing a word or phrase"
+  },
+  {
+    "slug": "wrap-paragraphs",
+    "category": "text",
+    "name": "Wrap Paragraphs",
+    "shortDesc": "Wrap prose to a chosen character width without breaking words"
+  },
+  {
+    "slug": "resume-keyword-match",
+    "category": "utilities",
+    "name": "Resume Keyword Match",
+    "shortDesc": "Compare explicit skills with your résumé text. This is a word check, not a hiring prediction."
+  },
+  {
+    "slug": "speaking-time",
+    "category": "utilities",
+    "name": "Speaking Time",
+    "shortDesc": "Plan a talk with a speaking pace and breaks"
+  },
+  {
+    "slug": "attendance-recovery",
+    "category": "utilities",
+    "name": "Attendance Recovery",
+    "shortDesc": "Find consecutive classes needed or how many you can miss"
+  },
+  {
+    "slug": "semester-gpa-target",
+    "category": "utilities",
+    "name": "Semester GPA Target",
+    "shortDesc": "Estimate the next GPA needed for a cumulative target"
+  },
+  {
+    "slug": "exam-time-planner",
+    "category": "utilities",
+    "name": "Exam Time Planner",
+    "shortDesc": "Budget writing time by question marks with review time set aside"
+  },
+  {
+    "slug": "negative-marking",
+    "category": "utilities",
+    "name": "Negative Marking",
+    "shortDesc": "Score an exam with a penalty for incorrect answers"
+  },
+  {
+    "slug": "revision-calendar",
+    "category": "utilities",
+    "name": "Revision Calendar",
+    "shortDesc": "Download spaced review dates for your calendar"
+  },
+  {
+    "slug": "linear-regression",
+    "category": "utilities",
+    "name": "Linear Regression",
+    "shortDesc": "Fit a straight line and predict a value"
+  },
+  {
+    "slug": "pearson-correlation",
+    "category": "utilities",
+    "name": "Pearson Correlation",
+    "shortDesc": "Measure linear association between two numeric lists"
+  },
+  {
+    "slug": "cosine-similarity",
+    "category": "utilities",
+    "name": "Cosine Similarity",
+    "shortDesc": "Compare the direction of two numeric vectors"
+  },
+  {
+    "slug": "prediction-error",
+    "category": "utilities",
+    "name": "Prediction Error",
+    "shortDesc": "Measure MAE, MSE and RMSE for model outputs"
+  },
+  {
+    "slug": "classification-metrics",
+    "category": "utilities",
+    "name": "Classification Metrics",
+    "shortDesc": "Compute precision, recall, accuracy and F1 from a confusion matrix"
+  },
+  {
+    "slug": "z-score",
+    "category": "utilities",
+    "name": "Z Score",
+    "shortDesc": "Measure distance from a population mean in standard deviations"
+  },
+  {
+    "slug": "moving-average",
+    "category": "utilities",
+    "name": "Moving Average",
+    "shortDesc": "Smooth an ordered series using a trailing window"
+  },
+  {
+    "slug": "outlier-finder",
+    "category": "utilities",
+    "name": "Outlier Finder",
+    "shortDesc": "Flag values outside the 1.5 IQR fences using interpolated quartiles"
+  },
+  {
+    "slug": "min-max-scaling",
+    "category": "utilities",
+    "name": "Min Max Scaling",
+    "shortDesc": "Rescale a series into the interval from zero to one"
+  },
+  {
+    "slug": "permutations-and-combinations",
+    "category": "utilities",
+    "name": "Permutations and Combinations",
+    "shortDesc": "Count ordered and unordered choices without repetition"
+  },
+  {
+    "slug": "arithmetic-sequence",
+    "category": "utilities",
+    "name": "Arithmetic Sequence",
+    "shortDesc": "Find the nth term and sum of a sequence with a fixed difference"
+  },
+  {
+    "slug": "geometric-sequence",
+    "category": "utilities",
+    "name": "Geometric Sequence",
+    "shortDesc": "Find the nth term and sum of a sequence with a fixed ratio"
+  },
+  {
+    "slug": "distance-between-points",
+    "category": "utilities",
+    "name": "Distance Between Points",
+    "shortDesc": "Calculate distance and midpoint in a coordinate plane"
+  },
+  {
+    "slug": "linear-system-solver",
+    "category": "utilities",
+    "name": "Linear System Solver",
+    "shortDesc": "Solve ax + by = c and dx + ey = f"
+  }
+]

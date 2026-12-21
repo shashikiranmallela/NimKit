@@ -1,0 +1,5 @@
+kit/node_modules/
+kit/dist-web/
+kit/public/vendor/
+kit/public/tex/
+kit/public/pdfjs/

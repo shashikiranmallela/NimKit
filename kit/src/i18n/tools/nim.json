@@ -1,0 +1,258 @@
+{
+  "pdf-form-filler": {
+    "name": "PDF Form Filler",
+    "shortDesc": "Fill interactive PDF fields, check boxes and choose options. For scanned forms use PDF Editor."
+  },
+  "pdf-blackout": {
+    "name": "PDF Blackout",
+    "shortDesc": "Cover sensitive regions with black rectangles. Export rasterizes all pages. Verify every page before sharing."
+  },
+  "edit-pdf-text": {
+    "name": "Edit Existing PDF Text",
+    "shortDesc": "Click printed text to replace it, or add a note, highlight or signature. Replacing text flattens the edited page."
+  },
+  "text-editor": {
+    "name": "Text Editor",
+    "shortDesc": "Format text and export a document. Save before leaving this page."
+  },
+  "pdf-page-organizer": {
+    "name": "PDF Page Organizer",
+    "shortDesc": "Duplicate, move, rotate or delete pages"
+  },
+  "attendance-calculator": {
+    "name": "Attendance Calculator",
+    "shortDesc": "Check attendance and classes needed"
+  },
+  "cgpa-to-percentage": {
+    "name": "CGPA to Percentage",
+    "shortDesc": "Use your institution’s multiplier"
+  },
+  "weighted-gpa": {
+    "name": "Weighted GPA",
+    "shortDesc": "Calculate a credit-weighted average"
+  },
+  "marks-percentage": {
+    "name": "Marks Percentage",
+    "shortDesc": "Calculate your score as a percentage"
+  },
+  "final-grade-needed": {
+    "name": "Final Grade Needed",
+    "shortDesc": "Find the exam score for a target grade"
+  },
+  "study-planner": {
+    "name": "Study Planner",
+    "shortDesc": "Divide revision time across days"
+  },
+  "reading-planner": {
+    "name": "Reading Planner",
+    "shortDesc": "Plan daily pages and reading time"
+  },
+  "quick-notes": {
+    "name": "Quick Notes",
+    "shortDesc": "Save a note in this browser only"
+  },
+  "photo-size-target": {
+    "name": "Photo Size Target",
+    "shortDesc": "Fit a photo under a specific KB limit"
+  },
+  "heic-to-jpg": {
+    "name": "HEIC to JPG",
+    "shortDesc": "Decode a HEIC photo to JPEG"
+  },
+  "remove-pdf-watermark": {
+    "name": "Remove PDF Watermark",
+    "shortDesc": "Remove standard watermark annotations from your own PDFs. Embedded page artwork stays intact."
+  },
+  "remove-watermark-from-image": {
+    "name": "Remove Watermark from Image",
+    "shortDesc": "Blend a rectangular mark into a simple background on your own image"
+  },
+  "excel-to-csv": {
+    "name": "Excel to CSV",
+    "shortDesc": "Export a sheet as comma-separated values"
+  },
+  "excel-to-json": {
+    "name": "Excel to JSON",
+    "shortDesc": "Export rows as objects using the first row as keys"
+  },
+  "excel-to-markdown": {
+    "name": "Excel to Markdown",
+    "shortDesc": "Create a Markdown table for notes or a README"
+  },
+  "workbook-summary": {
+    "name": "Workbook Summary",
+    "shortDesc": "List sheet names, used ranges and visibility"
+  },
+  "merge-workbooks": {
+    "name": "Merge Workbooks",
+    "shortDesc": "Combine visible sheets into one XLSX, keeping displayed values only"
+  },
+  "split-workbook": {
+    "name": "Split Workbook",
+    "shortDesc": "Download each visible nonempty sheet as a CSV in one ZIP"
+  },
+  "csv-to-excel": {
+    "name": "CSV to Excel",
+    "shortDesc": "Put one or more CSV files into separate Excel sheets"
+  },
+  "json-to-excel": {
+    "name": "JSON to Excel",
+    "shortDesc": "Create an XLSX from an array of records"
+  },
+  "stack-csv-files": {
+    "name": "Stack CSV Files",
+    "shortDesc": "Append rows from CSV files with matching column headers"
+  },
+  "split-csv-file": {
+    "name": "Split CSV File",
+    "shortDesc": "Create smaller CSV files with a header on each part"
+  },
+  "word-to-text": {
+    "name": "Word to Text",
+    "shortDesc": "Extract plain text from a DOCX document"
+  },
+  "word-to-markdown": {
+    "name": "Word to Markdown",
+    "shortDesc": "Turn DOCX headings, lists and paragraphs into Markdown without images"
+  },
+  "batch-photo-size-target": {
+    "name": "Batch Photo Size Target",
+    "shortDesc": "Fit each photo under the same KB limit and download a ZIP"
+  },
+  "batch-watermark": {
+    "name": "Batch Watermark",
+    "shortDesc": "Stamp a credit in the bottom right corner of every photo"
+  },
+  "pdf-form-data": {
+    "name": "PDF Form Data",
+    "shortDesc": "Extract field names and current form values as JSON"
+  },
+  "pdf-page-groups": {
+    "name": "PDF Page Groups",
+    "shortDesc": "Split into files of a fixed page count inside a ZIP"
+  },
+  "pdf-print-copies": {
+    "name": "PDF Print Copies",
+    "shortDesc": "Repeat a document in collated order for printing"
+  },
+  "reading-ease": {
+    "name": "Reading Ease",
+    "shortDesc": "Estimate the Flesch reading ease and grade level of English prose"
+  },
+  "long-sentence-finder": {
+    "name": "Long Sentence Finder",
+    "shortDesc": "Show sentences above a word limit"
+  },
+  "sentence-splitter": {
+    "name": "Sentence Splitter",
+    "shortDesc": "Put one sentence per line for translation or editing"
+  },
+  "grapheme-trimmer": {
+    "name": "Grapheme Trimmer",
+    "shortDesc": "Shorten text without splitting emoji or combined characters"
+  },
+  "emoji-extractor": {
+    "name": "Emoji Extractor",
+    "shortDesc": "Collect unique emoji including skin tones and joined sequences"
+  },
+  "subtitle-to-transcript": {
+    "name": "Subtitle to Transcript",
+    "shortDesc": "Remove timestamps, cues and styling from SRT and WebVTT"
+  },
+  "list-comparison": {
+    "name": "List Comparison",
+    "shortDesc": "Find common items and differences between two lists"
+  },
+  "line-filter": {
+    "name": "Line Filter",
+    "shortDesc": "Keep or remove lines containing a word or phrase"
+  },
+  "wrap-paragraphs": {
+    "name": "Wrap Paragraphs",
+    "shortDesc": "Wrap prose to a chosen character width without breaking words"
+  },
+  "resume-keyword-match": {
+    "name": "Resume Keyword Match",
+    "shortDesc": "Compare explicit skills with your résumé text. This is a word check, not a hiring prediction."
+  },
+  "speaking-time": {
+    "name": "Speaking Time",
+    "shortDesc": "Plan a talk with a speaking pace and breaks"
+  },
+  "attendance-recovery": {
+    "name": "Attendance Recovery",
+    "shortDesc": "Find consecutive classes needed or how many you can miss"
+  },
+  "semester-gpa-target": {
+    "name": "Semester GPA Target",
+    "shortDesc": "Estimate the next GPA needed for a cumulative target"
+  },
+  "exam-time-planner": {
+    "name": "Exam Time Planner",
+    "shortDesc": "Budget writing time by question marks with review time set aside"
+  },
+  "negative-marking": {
+    "name": "Negative Marking",
+    "shortDesc": "Score an exam with a penalty for incorrect answers"
+  },
+  "revision-calendar": {
+    "name": "Revision Calendar",
+    "shortDesc": "Download spaced review dates for your calendar"
+  },
+  "linear-regression": {
+    "name": "Linear Regression",
+    "shortDesc": "Fit a straight line and predict a value"
+  },
+  "pearson-correlation": {
+    "name": "Pearson Correlation",
+    "shortDesc": "Measure linear association between two numeric lists"
+  },
+  "cosine-similarity": {
+    "name": "Cosine Similarity",
+    "shortDesc": "Compare the direction of two numeric vectors"
+  },
+  "prediction-error": {
+    "name": "Prediction Error",
+    "shortDesc": "Measure MAE, MSE and RMSE for model outputs"
+  },
+  "classification-metrics": {
+    "name": "Classification Metrics",
+    "shortDesc": "Compute precision, recall, accuracy and F1 from a confusion matrix"
+  },
+  "z-score": {
+    "name": "Z Score",
+    "shortDesc": "Measure distance from a population mean in standard deviations"
+  },
+  "moving-average": {
+    "name": "Moving Average",
+    "shortDesc": "Smooth an ordered series using a trailing window"
+  },
+  "outlier-finder": {
+    "name": "Outlier Finder",
+    "shortDesc": "Flag values outside the 1.5 IQR fences using interpolated quartiles"
+  },
+  "min-max-scaling": {
+    "name": "Min Max Scaling",
+    "shortDesc": "Rescale a series into the interval from zero to one"
+  },
+  "permutations-and-combinations": {
+    "name": "Permutations and Combinations",
+    "shortDesc": "Count ordered and unordered choices without repetition"
+  },
+  "arithmetic-sequence": {
+    "name": "Arithmetic Sequence",
+    "shortDesc": "Find the nth term and sum of a sequence with a fixed difference"
+  },
+  "geometric-sequence": {
+    "name": "Geometric Sequence",
+    "shortDesc": "Find the nth term and sum of a sequence with a fixed ratio"
+  },
+  "distance-between-points": {
+    "name": "Distance Between Points",
+    "shortDesc": "Calculate distance and midpoint in a coordinate plane"
+  },
+  "linear-system-solver": {
+    "name": "Linear System Solver",
+    "shortDesc": "Solve ax + by = c and dx + ey = f"
+  }
+}

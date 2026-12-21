@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs && npm --prefix kit run build && node verify.cjs",
+    "test": "node verify.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "name": "nimkit"
+}
